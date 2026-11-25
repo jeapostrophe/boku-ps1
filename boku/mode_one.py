@@ -5,8 +5,9 @@ Mode One (`~/Dev/retro-trainer`, the phone frontend Jay plays on) does not apply
 SHA-1 is pinned in its compiled-in index, so `./make.sh export-to-mode-one`:
 
 1. packs `build/days/image.cue` -- what `./make.sh build-days` wrote -- with
-   `chdman createcd` into Mode One's host staging folder, `one/roms/boku.chd` (the folder
-   its `./one/make.sh push-roms` copies onto the phone, filenames `<index id>.<ext>`);
+   `chdman createcd` into retro-trainer's playthrough staging folder, `ipad/roms/boku.chd`
+   (the folder its `./ipad/make.sh --phone push-playthroughs` copies onto the phone,
+   filenames `<index id>.<ext>`);
 2. writes that file's SHA-1 to `one/index/boku.sha1`, the one-line file Mode One's index
    entry for Boku (`boku()` in `src/one/index.rs`) includes at compile time.
 
@@ -33,9 +34,9 @@ from boku.reader import BUILD_ID_NAME, DEFAULT_BUILD_DIR, build_id
 MODE_ONE_ENV = "BOKU_MODE_ONE"
 # Where this project already says Mode One lives (CLAUDE.md, research/tooling-setup.md).
 DEFAULT_MODE_ONE = Path.home() / "Dev" / "retro-trainer"
-# Both paths are Mode One's own: the folder `one/make.sh` stages ROMs in (`ROMS_DIR`), named
+# Both paths are retro-trainer's own: the folder `ipad/make.sh` stages playthroughs in, named
 # `<id>.<ext>` after the index id `boku`, and the pin its index includes.
-ROM_FILE = Path("one/roms/boku.chd")
+ROM_FILE = Path("ipad/roms/boku.chd")
 PIN_FILE = Path("one/index/boku.sha1")
 
 
@@ -88,8 +89,8 @@ def main_export(build: Path, mode_one: Path) -> int:
         f"wrote {result.chd}\n"
         f"  sha1 {result.sha1} -> {mode_one / PIN_FILE}\n"
         f"Mode One pins it at compile time. In {mode_one}:\n"
-        f"  ./one/make.sh ios deploy   # rebuild the app with the new pin\n"
-        f"  ./one/make.sh push-roms    # copy one/roms/ onto the phone\n"
+        f"  ./ipad/make.sh --phone deploy              # rebuild the app with the new pin\n"
+        f"  ./ipad/make.sh --phone push-playthroughs   # copy ipad/roms/ onto the phone\n"
         f"and commit {PIN_FILE} there if this is the build to keep. A playthrough saved on\n"
         f"another build boots this one fresh: load the memory card."
     )

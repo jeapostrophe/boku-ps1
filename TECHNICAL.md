@@ -200,7 +200,7 @@ release/    (ignored)  cut releases, one release/v<version>/ each, with the patc
   "How the translation is made" and § "Related work and credit" whole; what a release holds
   and checks, and how to withdraw the PPF, is `boku/release.py`'s docstring.
 * **Mode One** (`~/Dev/retro-trainer/one`), the phone frontend Jay plays on: it does not apply
-  the patch. `./make.sh export-to-mode-one` packs the built image as its `one/roms/boku.chd`
+  the patch. `./make.sh export-to-mode-one` packs the built image as its `ipad/roms/boku.chd`
   and pins that file's SHA-1 in its index (`boku/mode_one.py` says how). It runs PS1 on Beetle
   PSX, so the build must be confirmed on that core.
 

@@ -67,7 +67,7 @@ usage: ./make.sh <verb> [arguments]
   apply-patch ORIG PATCH --out FILE
                                 apply one of our patches, checking both hashes
   export-to-mode-one [arguments]
-                                pack build/days/ as Mode One's one/roms/boku.chd in
+                                pack build/days/ as retro-trainer's ipad/roms/boku.chd in
                                 ~/Dev/retro-trainer (--mode-one DIR, or $BOKU_MODE_ONE)
                                 and pin its SHA-1 in one/index/boku.sha1; needs chdman
                                 (./make.sh export-to-mode-one --help for the switches)

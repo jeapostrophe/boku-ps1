@@ -741,7 +741,7 @@ def build_parser() -> argparse.ArgumentParser:
             help="pack the built image as Mode One's boku.chd and pin its SHA-1 there",
             description=(
                 "PLAN REL-02: chdman-pack build/days/image.cue into the retro-trainer "
-                "checkout's one/roms/boku.chd and write that file's SHA-1 to its "
+                "checkout's ipad/roms/boku.chd and write that file's SHA-1 to its "
                 "one/index/boku.sha1, the checksum Mode One's index pins (boku.mode_one)."
             ),
         )
