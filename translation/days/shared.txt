@@ -490,14 +490,15 @@ E4028.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fri
 E4028.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4028.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.
 E4028.15	Aunt	Tonight's dinner was... // curry rice, marinated horse mackerel, salad and edamame, and so on and so on. I worked hard on it.
-E4028.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, by force.
+E4028.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, if you force it.
 E4028.17	Aunt	Tonight's dinner was... // I went and had the top-grade nigiri, the Rook Set, delivered from Osho Sushi in Sagi-no-sato.
 # NOTE E4028.17: Osho ("king") Sushi's Hisha ("rook") Set is a shogi joke (glossary § 1, shop names).
 # NOTE E4028.5: a hint for the quiz: the fridge (E4029's close-up) shows what dinner will be made
 #   from, but the breakfast ingredients are in it as well (mo, "too"), so they can mislead. She
 #   says it as a quiz host's rider (nao), hence "Please note".
-# NOTE E4028.16: gouin ni, "by force": she admits she is forcing the name Italian onto spaghetti
-#   with eggplant and fried tofu. "At a stretch" said that only to a British ear.
+# NOTE E4028.16: gouin ni, "forcibly": she admits she is forcing the name Italian onto spaghetti
+#   with eggplant and fried tofu. The word "force" stays in the line (Jay, 2026-12-14); "at a
+#   stretch" said the same thing only to a British ear.
 
 # --- E0020: G04, G05 -- the bath
 E0020.0	[SEL]	Take a bath? | Yes | No
@@ -1240,7 +1241,7 @@ E4064.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fri
 E4064.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4064.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.
 E4064.15	Aunt	Tonight's dinner was... // curry rice, marinated horse mackerel, salad and edamame, and so on and so on. I worked hard on it.
-E4064.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, by force.
+E4064.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, if you force it.
 E4064.17	Aunt	Tonight's dinner was... // I went and had the top-grade nigiri, the Rook Set, delivered from Osho Sushi in Sagi-no-sato.
 
 # --- E3171: H02 -- front of the house (Father arrives)
