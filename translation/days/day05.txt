@@ -38,7 +38,9 @@ E0520.7	Boku	...Nope.
 E0520.8	Aunt	Well, well, you're quite the grown-up, Boku-kun.
 E0520.9	Boku	Yeah. But now that I know what homesick means, // I kind of want to try getting homesick.
 E0520.10	Aunt	...I see. Well then, do your best.
-E0520.11	Aunt	You know, Auntie... // got homesick right away when she first came out to Tokyo as a young woman.
+E0520.11	Aunt	You know, Auntie... // got homesick right after she left home for Tokyo as a young woman.
+# NOTE E0520.11: she left Otaru, where she grew up (E1420.2), for Tokyo; the family moved from
+#   Tokyo to the valley later (E1212.4). "Came out to Tokyo" read as the wrong direction.
 
 # --- E0510: H26 -- the workshop
 E0510.0	Boku	Oh, there's a model airplane in front of you, Uncle!
@@ -76,6 +78,8 @@ E0551.13	Boku	Yeah, I know.
 E0551.14	Boy	Okay, all right!
 E0551.15	Boy	My name's Guts.
 E0551.16	Guts	This is our secret secret base. // Heh, pretty cool, huh?
+# NOTE E0551.16: Guts says himitsu twice, a secret "secret base" (himitsu no himitsu-kichi); he
+#   does it again with his "secret secret weapon" (E1650.0). The doubling is his and is heard.
 # VOICE E0551.17: actually -- translates honto wa
 E0551.17	Guts	Actually, nobody but members is allowed in, but...
 E0551.18	Guts	From now on, you're granted special permission to enter!

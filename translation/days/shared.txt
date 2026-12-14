@@ -479,7 +479,7 @@ E4028.1	(voice only)
 E4028.2	Aunt	Exactly right! Congratulations!
 E4028.3	(voice only)
 E4028.4	Aunt	Too bad, that was wrong.
-E4028.5	Aunt	Ta-daaa, wrong! // By the way, the fridge has the ingredients for breakfast in it too, so watch out for that.
+E4028.5	Aunt	Ta-daaa, wrong! // Please note that the breakfast ingredients are in the fridge too, so be a little careful.
 E4028.6	Aunt	Wrong, I'm afraid. // Summer vacation will be over soon, so do your best to get it right, Boku-kun.
 E4028.7	Aunt	Tonight's dinner was... // Hamburg steak, simmered vegetables, and deep-fried river shrimp, Auntie-style.
 E4028.8	Aunt	Tonight's dinner was... // tonkatsu, egg tofu, sake-steamed clams, and fresh-picked broad beans.
@@ -490,9 +490,14 @@ E4028.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fri
 E4028.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4028.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.
 E4028.15	Aunt	Tonight's dinner was... // curry rice, marinated horse mackerel, salad and edamame, and so on and so on. I worked hard on it.
-E4028.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, at a stretch.
+E4028.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, by force.
 E4028.17	Aunt	Tonight's dinner was... // I went and had the top-grade nigiri, the Rook Set, delivered from Osho Sushi in Sagi-no-sato.
 # NOTE E4028.17: Osho ("king") Sushi's Hisha ("rook") Set is a shogi joke (glossary § 1, shop names).
+# NOTE E4028.5: a hint for the quiz: the fridge (E4029's close-up) shows what dinner will be made
+#   from, but the breakfast ingredients are in it as well (mo, "too"), so they can mislead. She
+#   says it as a quiz host's rider (nao), hence "Please note".
+# NOTE E4028.16: gouin ni, "by force": she admits she is forcing the name Italian onto spaghetti
+#   with eggplant and fried tofu. "At a stretch" said that only to a British ear.
 
 # --- E0020: G04, G05 -- the bath
 E0020.0	[SEL]	Take a bath? | Yes | No
@@ -1224,7 +1229,7 @@ E4064.1	(voice only)
 E4064.2	Aunt	Exactly right! Congratulations!
 E4064.3	(voice only)
 E4064.4	Aunt	Too bad, that was wrong.
-E4064.5	Aunt	Ta-daaa, wrong! // By the way, the fridge has the ingredients for breakfast in it too, so watch out for that.
+E4064.5	Aunt	Ta-daaa, wrong! // Please note that the breakfast ingredients are in the fridge too, so be a little careful.
 E4064.6	Aunt	Wrong, I'm afraid. // Summer vacation will be over soon, so do your best to get it right, Boku-kun.
 E4064.7	Aunt	Tonight's dinner was... // Hamburg steak, simmered vegetables, and deep-fried river shrimp, Auntie-style.
 E4064.8	Aunt	Tonight's dinner was... // tonkatsu, egg tofu, sake-steamed clams, and fresh-picked broad beans.
@@ -1235,7 +1240,7 @@ E4064.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fri
 E4064.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4064.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.
 E4064.15	Aunt	Tonight's dinner was... // curry rice, marinated horse mackerel, salad and edamame, and so on and so on. I worked hard on it.
-E4064.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, at a stretch.
+E4064.16	Aunt	Tonight's dinner was... // spaghetti, chilled eggplant, grilled fried tofu, soup and salad. Italian-style, by force.
 E4064.17	Aunt	Tonight's dinner was... // I went and had the top-grade nigiri, the Rook Set, delivered from Osho Sushi in Sagi-no-sato.
 
 # --- E3171: H02 -- front of the house (Father arrives)

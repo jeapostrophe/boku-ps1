@@ -131,7 +131,9 @@ E0332.3	Moe	But I'll get good before summer vacation is over!
 E0332.4	Moe	Definitely, probably, surely...
 E0332.5	Boku	Hey, let me borrow the clarinet too.
 E0332.6	Moe	No way! You put your mouth on this thing.
-E0332.7	Moe	Playing a pipe out in the night breeze feels so nice...
+E0332.7	Moe	Playing the clarinet out in the night breeze feels so nice...
+# NOTE E0332.7: fue, the everyday word for any instrument you blow, is her clarinet here (and in
+#   Boku's mouth at E1232.0). English has no such everyday word, so the instrument is named.
 
 # --- E0341: G06 -- TV room
 # VOICE E0341.0: just -- only just translates sakki ... bakka

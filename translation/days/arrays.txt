@@ -140,7 +140,7 @@ exe@8003D5F0.21	(unlabelled)	Record the events up to today
 exe@8003D5F0.22	(unlabelled)	on the MEMORY CARD?
 exe@8003D5F0.23	(unlabelled)	(Uses 1 block)
 exe@8003D5F0.24	(unlabelled)	The MEMORY CARD is not formatted.
-exe@8003D5F0.25	(unlabelled)	Continue the game anyway?
+exe@8003D5F0.25	(unlabelled)	Continue the game?
 exe@8003D5F0.26	(unlabelled)	Format it?
 exe@8003D5F0.27	(unlabelled)	Formatting...
 exe@8003D5F0.28	(unlabelled)	Format and save complete.
@@ -151,6 +151,10 @@ exe@8003D5F0.31	(unlabelled)	This data is out of date.
 #   one question drawn over two lines; the lenticular brackets of .13, .23 (and exe@8003D9BC.4)
 #   become parentheses, which the font has. .3 is worded to fit its panel on one line (Jay,
 #   2026-09-24, decisions.html § 8b).
+# NOTE exe@8003D5F0.8, .25: both open with kono mama ("as things stand"). .8 is only ever drawn
+#   under .1, .2 or .3 (no card, no access, no free blocks; the records of g_mc_msg), so there it
+#   is "anyway". .25 is drawn alone, after an ordinary save, where nothing has gone wrong: it
+#   only asks whether to carry on playing, so it has no "anyway" (Jay's play notes, 2026-12-14).
 
 # --- exe@8003D9BC: config screen labels
 exe@8003D9BC.0	(unlabelled)	Message display
