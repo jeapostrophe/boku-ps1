@@ -37,7 +37,9 @@ PPF-less ones. The main zip on GitHub is left as posted; its copy of the notes o
 PPF only "while the release page lists it", which stays true.
 
 A player tells versions apart by the patched image's SHA-1 (Jay, 2026-09-27), so README §
-"Which version do I have?" (`VERSIONS_HEADING`) lists every posted version's two SHA-1s.
+"Which version do I have?" (`VERSIONS_HEADING`) lists every posted version's patched SHA-1,
+under an `original` row holding the dump's (`boku.importer.IMAGE_SHA1`), which every version
+patches.
 `release` works from a clean tagged commit and writes only under `release/`; the row is
 committed after the tag, so `./make.sh release-row DIR` writes it, from the `PATCH.json` in
 the main zip -- the file players get. `publish-release` refuses, under `--yes`, a release
@@ -144,9 +146,9 @@ REDUMP_URL = "http://redump.org/disc/4890/"
 #: a line; a release is only of a build that was given none.
 BUILD_ARGS_NAME = "BUILD-ARGS.txt"
 README_PATH = Path("README.md")
-#: README's table of every posted version's two SHA-1s (the module docstring).
+#: README's table of every posted version's patched SHA-1 (the module docstring).
 VERSIONS_HEADING = "Which version do I have?"
-VERSIONS_HEADER = "| version | your dump's SHA-1, before patching | the patched image's SHA-1 |"
+VERSIONS_HEADER = "| version | the image's SHA-1 |"
 
 _VERSION = re.compile(r"[0-9A-Za-z][0-9A-Za-z.+-]*")
 _GITHUB = re.compile(r"github\.com[:/](?P<repo>[^/\s]+/[^/\s]+?)(?:\.git)?/?$")
@@ -791,9 +793,9 @@ def remote_tag_commit(git_repo: Path, remote: str, tag: str) -> str | None:
 
 
 def version_row(version: str, patch: dict) -> str:
-    """A version's row in README's `VERSIONS_HEADING` table, from its `PATCH.json`."""
-    original, result = patch["original"]["sha1"], patch["result"]["sha1"]
-    return f"| {TAG_PREFIX}{version} | `{original}` | `{result}` |"
+    """A version's row in README's `VERSIONS_HEADING` table, from its `PATCH.json`: the
+    patched image's SHA-1. The dump's is the table's `original` row, one for every version."""
+    return f"| {TAG_PREFIX}{version} | `{patch['result']['sha1']}` |"
 
 
 def _row_version(row: str) -> str:

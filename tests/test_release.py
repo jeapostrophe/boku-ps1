@@ -31,7 +31,7 @@ from boku.coverage import (
     WRITTEN_FIELD,
 )
 from boku.disc import RAW_SECTOR_SIZE
-from boku.importer import sha1_of
+from boku.importer import IMAGE_SHA1, sha1_of
 from boku.packets import markdown_sections
 from boku.patchfile import (
     _CONVERT,
@@ -943,13 +943,21 @@ def test_the_readme_holds_the_table_release_row_writes():
     assert version_lines(with_version_row(readme, version_row("9.9.9", patch)), "v9.9.9")
 
 
-def test_release_row_writes_both_sha1s_from_the_posted_zip(cut_release, repo):
+def test_the_readmes_original_row_is_the_dump_the_importer_pins():
+    """Every version patches the one dump, so the table lists its SHA-1 once, as `original`."""
+    readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+    (row,) = version_lines(readme, "original")
+    assert [cell.strip(" `") for cell in row.split("|")[1:-1]] == ["original", IMAGE_SHA1]
+
+
+def test_release_row_writes_the_patched_sha1_from_the_posted_zip(cut_release, repo):
+    """The dump's SHA-1 is the `original` row's, the same for every version (Jay, 2026-12)."""
     patch = contract(cut_release / MAIN.directory)
     assert main_release_row(cut_release, repo) == 0
     readme = (repo / "README.md").read_text()
     (row,) = version_lines(readme, "v0.2.0")
     cells = [cell.strip(" `") for cell in row.split("|")[1:-1]]
-    assert cells == ["v0.2.0", patch["original"]["sha1"], patch["result"]["sha1"]]
+    assert cells == ["v0.2.0", patch["result"]["sha1"]]
     assert main_release_row(cut_release, repo) == 0
     assert (repo / "README.md").read_text() == readme, "a second run is not a no-op"
 
@@ -970,8 +978,8 @@ def test_release_row_replaces_a_row_that_disagrees_in_place(cut_release, repo):
     readme_path = repo / "README.md"
     right = readme_path.read_text()
     (row,) = version_lines(right, "v0.2.0")
-    older = "| v0.1.0 | `" + "1" * 40 + "` | `" + "2" * 40 + "` |"
-    readme_path.write_text(right.replace(row, f"{older}\n| v0.2.0 | `x` | `y` |"))
+    older = "| v0.1.0 | `" + "2" * 40 + "` |"
+    readme_path.write_text(right.replace(row, f"{older}\n| v0.2.0 | `x` |"))
     assert main_release_row(cut_release, repo) == 0
     assert readme_path.read_text() == right.replace(row, f"{older}\n{row}")
 

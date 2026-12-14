@@ -643,9 +643,10 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
       wording restored (his `E0175.0` and `E0171.1` were not restored until `TRN-18`) (`~/.claude/session-notes/boku-ps1/2026-09-23-trn10-review-applied.md`).
       `./make.sh build-days` lays out 2,908 lines and refuses 96. Earlier draft: tag
       `pre-trn10-2026-09-23`.
-- [ ] **[TRN-05]** **Play it.** A full playthrough of the patched game looking for wrong-context
-      lines, overflow the lints missed, untranslated stragglers, and tone. Findings go back
-      through the workflow, not hand-patched around it. Harmed: the player.
+- [x] **[TRN-05]** **Play it.** DONE 2026-12-14: Jay played the whole patched game through (v1),
+      and a player played it through on real hardware with no problems. Jay's ten line notes from
+      his playthrough went through the translation reviewer (the strongest model, AGT-7) against
+      the Japanese, not hand-patched (Cira block of 2026-12-14). Harmed (was): the player.
 
 ## Textures
 
@@ -1012,9 +1013,9 @@ a still plus the credits line texture (`research/data/texture-census.tsv` `credi
 
 - [x] **[REL-01]** **Confirm on the targets.** DONE 2026-09-25: Jay confirmed the release's
       statement as written (`boku/release-notes.md`): developed and played on Beetle PSX (Mode One's
-      core) and DuckStation, with XEBRA as the accuracy check, never tested on real hardware (Jay
-      has none, 2026-09-21). Reopen if a hardware report arrives. Harmed (was): players on whatever
-      was not tested.
+      core) and DuckStation, with XEBRA as the accuracy check. 2026-12-14: a player reported
+      playing v1 through on real hardware with no problems, so README § "Where it is played" (which
+      the notes quote) now says so. Harmed (was): players on whatever was not tested.
 - [x] **[REL-02]** **Mode One integration**, in `~/Dev/retro-trainer`. DONE 2026-09-25 (boku-ps1
       `a14f43d`; retro-trainer `7d6b50c` and the pin commit after it): RULED by Jay — Mode One
       does not apply the patch. `./make.sh export-to-mode-one` (`boku.mode_one`) packs `build/days`
@@ -1023,19 +1024,14 @@ a still plus the credits line texture (`research/data/texture-census.tsv` `credi
       the CHD boots to the title on Beetle with Mode One's BIOS. Each export re-pins, so Mode One is
       rebuilt (`./one/make.sh ios deploy`, `push-roms`), and a playthrough from another build boots
       fresh keeping its memory card (`SlotMeta.disc_identity`). Harmed (was): Jay, the first player.
-- [ ] **[REL-03]** **Public release.** GitHub Release as the primary home. The machinery is built
-      (`REL-04`, `ca619fc`): the main download is the xdelta, the `.cue`, four hashes each side,
-      plain instructions (extract CHD → hash → patch), credits (README § "Related work") and a
-      plain statement of how the translation was made; the PPF is a separate, optional download
-      (Jay, 2026-09-25: "if Millennium Kitchen wants we'll remove it") — `release --no-ppf` /
-      `publish-release --withdraw-ppf` remove it in one step. v1 cut 2026-09-30 (tag `v1`,
-      `fe807a34`; patched SHA-1 `3ab94dcb…`), its README row pushed, and posted to GitHub as a
-      draft (Jay's call). Left: Jay publishes the draft and makes `jeapostrophe/boku-ps1` public
-      (private at v1, Jay's call); the video link goes at the README's VIDEO comment. `REL-01`'s
-      sentence on where it has been played is in `boku/release-notes.md`. Listing on romhack.ing /
-      romhacking.net is optional and not worth bending anything for (romhack.ing withholds
-      machine-assisted translations from web download; Jay, 2026-09-20: the scene's view of AI is
-      not an input). Harmed: everyone who is not Jay.
+- [x] **[REL-03]** **Public release.** DONE (Jay, 2026-12-14): v1 is published on GitHub Releases
+      (tag `v1`, `fe807a34`; patched SHA-1 `3ab94dcb…`), the repository is public, and the video
+      is linked from the README. The machinery is `REL-04`'s (`ca619fc`); the PPF can still be
+      withdrawn in one step (`release --no-ppf` / `publish-release --withdraw-ppf`). README §
+      "Which version do I have?" now lists the dump once, as `original`, and each version's
+      patched SHA-1 (Jay's change; `release-row` writes that shape). Listing on romhack.ing /
+      romhacking.net stays optional and not worth bending anything for. Harmed (was): everyone
+      who is not Jay.
 - [x] **[REL-04]** **The release machinery.** DONE 2026-09-25 (`8158ad9`): `./make.sh release`
       refuses anything uncommitted, runs build-days, and writes `release/v<version>/` — xdelta +
       PPF against the Redump base, `PATCH.json`/`README.txt` (four hashes a side), the `.cue`,

@@ -53,12 +53,12 @@ unpatched disc instead; the release says how.
 
 Take the SHA-1 of your patched image — the `.img` the patch wrote, not the `.cue` or a `.chd`
 made from it (`shasum -a 1`, `sha1sum`, or `certutil -hashfile <file> SHA1`) — and find it in
-the right-hand column. The xdelta and the PPF of a version make the same image. The middle
-column is the dump that version patches.
+the table. The xdelta and the PPF of a version make the same image. The `original` row is the
+dump every version patches: your image before patching.
 
 | version | the image's SHA-1 |
 |---|---|
-| original | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa`
+| original | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` |
 | v1 | `3ab94dcb5338bd17a8cf848d931efc0476fc9aa4` |
 
 A version is listed here as it is published.
@@ -66,7 +66,7 @@ A version is listed here as it is published.
 ## Where it is played
 
 The project is developed and played on Beetle PSX (the mednafen core, as in RetroArch) and
-DuckStation. It has never been tested on a real PlayStation.
+DuckStation, and a player has played it through on a real PlayStation without a problem.
 
 ## Who this is for, and what kind of translation it is
 

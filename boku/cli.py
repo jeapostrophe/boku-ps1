@@ -462,10 +462,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     release_row = subcommands.add_parser(
         "release-row",
-        help="write a tagged release's two SHA-1s into README.md's table of versions",
+        help="write a tagged release's patched SHA-1 into README.md's table of versions",
         description=(
-            f"Write release/v<version>/'s row -- the SHA-1 of the dump it patches and of the "
-            f"image it makes, read from the zip it posts -- into README.md's table "
+            f"Write release/v<version>/'s row -- the SHA-1 of the image it makes, read from "
+            f"the zip it posts -- into README.md's table "
             f"'{VERSIONS_HEADING}', replacing a row for that version that disagrees. Commit "
             f"and push README.md before publish-release --yes, which refuses a release the "
             f"README on GitHub's default branch does not list."

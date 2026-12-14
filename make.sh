@@ -80,7 +80,7 @@ usage: ./make.sh <verb> [arguments]
                                 them the patched disc as image, .cue and .chd, and the
                                 dump the same way in release/v0/ (--base-chd: your .chd)
                                 (uv run boku release --help)
-  release-row DIR               write the tagged release DIR's two SHA-1s into README.md's
+  release-row DIR               write the tagged release DIR's patched SHA-1 into README.md's
                                 "Which version do I have?" table, from the zip it posts;
                                 commit and push README.md before publish-release --yes,
                                 which refuses a release the README on GitHub's default
