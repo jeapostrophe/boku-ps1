@@ -120,6 +120,12 @@ and went with this... and it worked out!
 
 — Jay McCarthy, September 2026
 
+## More summers in English
+
+If you enjoyed this one: [boku4-translation/boku-psp4](https://github.com/boku4-translation/boku-psp4)
+is an English patch for *Boku no Natsuyasumi 4* (PSP, 2009) — August 1985 on an island in
+the Seto Inland Sea — built by following this project's structure.
+
 ## Related work and credit
 
 None of these target the PS1 original's text, and all of them made this project's first day
