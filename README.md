@@ -120,6 +120,10 @@ and went with this... and it worked out!
 
 — Jay McCarthy, September 2026
 
+## Guidebook
+
+Check out this translation of the official guidebook by Meeres: [Boku no Natsuyasumi Koushiki Guidebook ~ Sora ga Takakatta Ano Koro ~](https://bokunatsu1guide.neocities.org/)!
+
 ## More summers in English
 
 If you enjoyed this one: [boku4-translation/boku-psp4](https://github.com/boku4-translation/boku-psp4)
