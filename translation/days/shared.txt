@@ -33,7 +33,7 @@
 # altar room, Boku's room, the landing, the sisters' room, the veranda, the television room), the
 # grounds (the gate, Ken-bo and his fur, the trellis, the garden animals, the sheds, the clay room,
 # the workshop, behind it, the kiln, the water), the nearest outdoors (the pond and the two far
-# waters, the tool store, the Jizo, the beehive, the secret-base approach, the beetle trees, the
+# waters, the tool store, the Jizo, the wasps' nest, the secret-base approach, the beetle trees, the
 # hill), the far outdoors (the beach, Saori's camp), meals (E0006, E0007, E0009, E0010), the
 # evening (E4028, E0020, the locked doors, E0002, E0023).
 #
@@ -154,28 +154,28 @@ E4019.0	Boku	Cold...
 # --- E4020: D03 -- water by Dragon God Pond
 E4020.0	Boku	Cold...
 
-# --- E4022: A13 -- the beehive; G17 -- the veranda
+# --- E4022: A13 -- the wasps' nest; G17 -- the veranda
 E4022.0	Boku	Whoa-oa-oa......
 E4022.1	Boku	Aaagh!
-E4022.2	Aunt	So you're finally awake. // You have to be careful around beehives. // It'd be awful if you got stung somewhere important.
+E4022.2	Aunt	So you're finally awake. // You have to be careful around wasps' nests. // It'd be awful if you got stung somewhere important.
 E4022.3	Aunt	Well, I thought you'd gone and died, // but by the look of you, you've got plenty of life left in you!
 E4022.4	Aunt	What a shame... While you were out cold, Boku-kun, // aaall of us were going to go and eat something delicious.
 
 # --- E4023: C04 -- far end of the log bridge; G17 -- the veranda
 E4023.0	Boku	Whoa-oa-oa......
 E4023.1	Boku	Aaagh!
-E4023.2	Aunt	So you're finally awake. // You have to be careful around beehives. // It'd be awful if you got stung somewhere important.
+E4023.2	Aunt	So you're finally awake. // You have to be careful around wasps' nests. // It'd be awful if you got stung somewhere important.
 E4023.3	Aunt	Well, I thought you'd gone and died, // but by the look of you, you've got plenty of life left in you!
 E4023.4	Aunt	What a shame... While you were out cold, Boku-kun, // aaall of us were going to go and eat something delicious.
 
 # --- E4024: D10; G17 -- the veranda
 E4024.0	Boku	Whoa-oa-oa......
 E4024.1	Boku	Aaagh!
-E4024.2	Aunt	So you're finally awake. // You have to be careful around beehives. // It'd be awful if you got stung somewhere important.
+E4024.2	Aunt	So you're finally awake. // You have to be careful around wasps' nests. // It'd be awful if you got stung somewhere important.
 E4024.3	Aunt	Well, I thought you'd gone and died, // but by the look of you, you've got plenty of life left in you!
 E4024.4	Aunt	What a shame... While you were out cold, Boku-kun, // aaall of us were going to go and eat something delicious.
-# NOTE E4022-E4024: one recording in three places (the hive, the log bridge, a fall at D10); the
-#   beehive warning is in all three, as in the Japanese.
+# NOTE E4022-E4024: one recording in three places (the nest, the log bridge, a fall at D10); the
+#   wasps' nest warning is in all three, as in the Japanese.
 
 
 # --- E8056: A11 -- the fortune-telling Jizo
@@ -216,10 +216,10 @@ E4036.1	Boku	There's nothing here.
 E4036.2	[SEL]	Spread sugar water | Kick the tree
 E4036.3	Boku	All right!
 
-# --- E4038: A13 -- the beehive
+# --- E4038: A13 -- the wasps' nest
 E4038.0	Boku	......
 
-# --- E4039: A13 -- the beehive
+# --- E4039: A13 -- the wasps' nest
 E4039.0	Boku	......
 
 # --- E4042: H06 -- Ken-bo's kennel
@@ -330,8 +330,8 @@ E6004.40	Boku	Jeez, Wolf Girl...
 # NOTE E6004.32: the fright has cured his hiccups.
 
 # --- E6005: D07 -- Saori's camp
-E6005.0	Saori	Here, Boku-kun, your photos are ready.
-E6005.1	Saori	Here, Boku-kun, your photos are ready.
+E6005.0	Saori	Here, Boku-kun, your photo's ready.
+E6005.1	Saori	Here, Boku-kun, your photo's ready.
 E6005.2	Narrator	It was then that I thought: // was there not some way // of luring that mysterious weird ghost to Saori's machine?
 E6005.3	Narrator	Yes... I knew // what that weird ghost liked to eat...
 
@@ -421,7 +421,7 @@ E8052.0	(unlabelled)	A big wide-open mouth, going "Oink."
 #   pig-shaped mosquito-coil holder of a Showa summer. Rendered as the line says it, unnamed.
 
 # --- E8053: H05 -- the morning-glory trellis
-E8053.0	(unlabelled)	The sky-blue hose on the tap is glittering in the sun.
+E8053.0	(unlabelled)	The sky-blue hose on the tap is glittering.
 
 # --- E8055: H15 -- the climbing kiln
 E8055.0	(unlabelled)	It looks kind of like a whale that has climbed up onto land.
@@ -485,7 +485,7 @@ E4028.7	Aunt	Tonight's dinner was... // Hamburg steak, simmered vegetables, and 
 E4028.8	Aunt	Tonight's dinner was... // tonkatsu, egg tofu, sake-steamed clams, and fresh-picked broad beans.
 E4028.9	Aunt	Tonight's dinner was... // spring rolls, happosai, soup and a tofu salad. I tried making it all Chinese.
 E4028.10	Aunt	Tonight's dinner was... // sashimi, simmered hijiki and tempura. I put together a purely Japanese spread.
-E4028.11	Aunt	Tonight's dinner was... // sea bass meuniere, bang bang chicken, kinchaku pouches and cold tofu, aaall of them Auntie's favorites.
+E4028.11	Aunt	Tonight's dinner was... // sea bass meuniere, bang bang chicken, simmered kinchaku pouches and cold tofu, aaall of them Auntie's favorites.
 E4028.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fried tofu braised with greens, and so on. I tried mixing and matching.
 E4028.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4028.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.
@@ -608,7 +608,7 @@ E0904.5	Uncle	Hmm, you'd have to make a really big tenkara fly.
 E0904.6	Boku	What should I do?
 E0904.7	Uncle	Let's see... // then go and find something in the mountains that could be material for a fly. // Then Uncle will make you a handmade, extra-large fly.
 E0904.8	Boku	What kind of material is good?
-E0904.9	Uncle	Hmm... for example, our doggy... // something like Ken-bo's fur, or a bird's feather that's a bit stiff...
+E0904.9	Uncle	Hmm... for example, like our doggy... // like Ken-bo's fur, a bird's feather that's a bit stiff, or something...
 E0904.10	Boku	Oh, that's easy.
 E0904.11	Uncle	Is it? Well then, good luck...
 
@@ -672,7 +672,7 @@ E1251.1	Boku	...Bench.
 
 # --- E1252: A18 -- the secret base
 E1252.0	Fat	Were model planes big where you're from too?
-E1252.1	Boku	Yeah! But I'm... // lousy at bending the bamboo strips and cutting the aluminium tubes...
+E1252.1	Boku	Yeah! But I'm... // lousy at bending the bamboo strips and cutting the aluminum tubes...
 
 # --- E1253: A18 -- the secret base
 E1253.0	Specs	When I grow up, I'm going to be an important person and build a big library in this village.
@@ -702,7 +702,7 @@ E1453.2	Specs	Gacchan and Fat can touch them no problem, but I was the only one.
 # --- E1506: C15 -- the beach, its right end (the ear bone)
 E1506.0	Boku	What could it be, I wonder?
 
-# --- E4058: A13 -- the beehive; G17 -- the veranda (day 15, the house empty)
+# --- E4058: A13 -- the wasps' nest; G17 -- the veranda (day 15, the house empty)
 E4058.0	Boku	Whoa-oa-oa......
 E4058.1	(voice only)
 E4058.2	Boku	Aaagh!
@@ -961,7 +961,7 @@ E6001.9	Boku	Dragonflies... there are lots of dragonflies flying.
 E6001.10	Saori	Huh, when did there get to be so many...
 # VOICE E6001.11: just -- translates chodo (just like today)
 E6001.11	Saori	When I was little, I lived in the town at the foot of this mountain. // That day, too, there were lots of dragonflies flying, just like today...
-E6001.12	Saori	Back when I was still smaller than you are now, Boku-kun... // I came hiking around here with my family... // That day, before I knew it, I'd gotten lost... // Evening came, and I got scared... // I sat on a big rock on the riverbank and cried... // And then, that voice...
+E6001.12	Saori	Back when I was still smaller than you are now, Boku-kun... // I came hiking around here with my family... // That day, before I knew it, I'd gotten lost... // Evening came, and I felt all alone and helpless... // I sat on a big rock on the riverbank and cried... // And then, that voice...
 E6001.13	Boku	What kind of voice?
 E6001.14	(voice only)
 E6001.15	Saori	I got scared, and I ran flat out down the mountain path in the evening glow... // and the next thing I knew, I'd been found by men of the youth association who'd come up the mountain looking for me.
@@ -1015,7 +1015,7 @@ E6101.9	Boku	Dragonflies... there are lots of dragonflies flying.
 E6101.10	Saori	Huh, when did there get to be so many...
 # VOICE E6101.11: just -- translates chodo (just like today); same recording as E6001.11
 E6101.11	Saori	When I was little, I lived in the town at the foot of this mountain. // That day, too, there were lots of dragonflies flying, just like today...
-E6101.12	Saori	Back when I was still smaller than you are now, Boku-kun... // I came hiking around here with my family... // That day, before I knew it, I'd gotten lost... // Evening came, and I got scared... // I sat on a big rock on the riverbank and cried... // And then, that voice...
+E6101.12	Saori	Back when I was still smaller than you are now, Boku-kun... // I came hiking around here with my family... // That day, before I knew it, I'd gotten lost... // Evening came, and I felt all alone and helpless... // I sat on a big rock on the riverbank and cried... // And then, that voice...
 E6101.13	Boku	What kind of voice?
 E6101.14	(voice only)
 E6101.15	Saori	I got scared, and I ran flat out down the mountain path in the evening glow... // and the next thing I knew, I'd been found by men of the youth association who'd come up the mountain looking for me.
@@ -1076,8 +1076,8 @@ E6104.39	Saori	Then it was an earthworm.
 E6104.40	Boku	Jeez, Wolf Girl...
 
 # --- E6105: D07 -- Saori's camp
-E6105.0	Saori	Here, Boku-kun, your photos are ready.
-E6105.1	Saori	Here, Boku-kun, your photos are ready.
+E6105.0	Saori	Here, Boku-kun, your photo's ready.
+E6105.1	Saori	Here, Boku-kun, your photo's ready.
 E6105.2	Narrator	It was then that I thought: // was there not some way // of luring that mysterious weird ghost to Saori's machine?
 E6105.3	Narrator	Yes... I knew // what that weird ghost liked to eat...
 
@@ -1124,7 +1124,7 @@ E2303.3	Moe	...
 E2303.4	(unlabelled)	Anyway, I'll read it.
 E2303.5	Shirabe	What's that?
 E2303.6	Moe	Shirabe, be quiet! // I'm going to read it...
-E2303.7	Moe	Spring: the flow of the great river, the fragrance of the flowers in full bloom... // Now America, the land of dreams I read of in the adventure novels of Mark Twain, and // the country of my birth... this beloved homeland of mine, Japan, are at war. // Tom Sawyer. Huckleberry Finn. // The wind and the sunlight that blow across the fields and hills where they played... // I wished that one day I might feel them on my own skin... // Until today, I have studied their language, in secret and with all my heart, but... // that too, it seems, has nearly reached its end. // I have had to hide my English dictionary here as well. // If this war should end, and I am still alive, // then this innocent resolve of mine, pure as spring water... // and this elation, like the south wind that heralds the coming of spring... // these I wish to convey to my future self.    Spring, Showa 17...
+E2303.7	Moe	Spring: the flow of the great river, the fragrance of the flowers in full bloom... // Now America, the land of dreams I read of in the adventure novels of Mark Twain, and // the country of my birth... this beloved homeland of mine, Japan, are at war. // Tom Sawyer. Huckleberry Finn. // The wind that blows across the fields and hills where they played, and the sunlight... // I wished that one day I might feel them on my own skin... // Until today, I have studied their language, in secret and with all my heart, but... // that too, it seems, has nearly reached its end. // I have had to hide my English dictionary here as well. // If this war should end, and I am still alive, // then this innocent resolve of mine, pure as spring water... // and this elation, like the south wind that heralds the coming of spring... // these I wish to convey to my future self.    Spring, Showa 17...
 E2303.8	Uncle	What about a name?
 E2303.9	Moe	It doesn't say.
 E2303.10	Uncle	I see...
@@ -1145,7 +1145,7 @@ E2304.2	Aunt	Here, Boku-kun, this is for you.
 E2304.3	Boku	Oh, the photo's ready. Thanks, Auntie.
 
 # --- E2405: E08 -- the secret shortcut, a hole in the cave; I12 -- close-up
-E2405.0	Narrator	This hole seemed to lead somewhere... // or so I thought.
+E2405.0	Narrator	This hole seems to lead somewhere... // I thought to myself.
 
 # --- E2401: G02 -- breakfast ("I'll go to school after all")
 E2401.0	Moe	Um...
@@ -1236,7 +1236,7 @@ E4064.7	Aunt	Tonight's dinner was... // Hamburg steak, simmered vegetables, and 
 E4064.8	Aunt	Tonight's dinner was... // tonkatsu, egg tofu, sake-steamed clams, and fresh-picked broad beans.
 E4064.9	Aunt	Tonight's dinner was... // spring rolls, happosai, soup and a tofu salad. I tried making it all Chinese.
 E4064.10	Aunt	Tonight's dinner was... // sashimi, simmered hijiki and tempura. I put together a purely Japanese spread.
-E4064.11	Aunt	Tonight's dinner was... // sea bass meuniere, bang bang chicken, kinchaku pouches and cold tofu, aaall of them Auntie's favorites.
+E4064.11	Aunt	Tonight's dinner was... // sea bass meuniere, bang bang chicken, simmered kinchaku pouches and cold tofu, aaall of them Auntie's favorites.
 E4064.12	Aunt	Tonight's dinner was... // omurice, cheese en papillote, thick fried tofu braised with greens, and so on. I tried mixing and matching.
 E4064.13	Aunt	Tonight's dinner was... // fried rice, Chinese soup, sweet-and-sour pork, shumai and so on. I tried making it all to Shirabe's taste.
 E4064.14	Aunt	Tonight's dinner was... // cabbage rolls and grilled eggplant, with an open omelette thrown in, put together to Moe's taste.

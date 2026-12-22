@@ -113,7 +113,7 @@ E0445.10	Boku	My mom.
 E0445.11	Aunt	You'll have to tell your mom you've been a good boy.
 E0445.12	Boku	Yeah.
 E0445.13	Aunt	Well then, you two get along, now.
-E0445.14	Shirabe	I think Shirabe will go home soon too. // The bridge past here has fallen down, // and over that way there's a gigantic beehive... // ...you can keep watch on the watermelon field or something.
+E0445.14	Shirabe	I think Shirabe will go home soon too. // The bridge past here has fallen down, // and over that way there's a gigantic wasps' nest... // ...you can keep watch on the watermelon field or something.
 E0445.15	Shirabe	It was a teeny bit fun. Bye...
 E0445.16	Shirabe	But don't you start calling me Pipsqueak too. I won't haaave it!
 # NOTE E0445.5-.6: the aunt never says "cheese"; she asks what Dad likes best and the child
@@ -160,10 +160,10 @@ E0404.8	Aunt	All right, I'll start making it right away.
 # --- E0406: G01 -- living room; I06 -- the ice shaver
 E0406.0	Boku	Wow, amazing!
 E0406.1	Shirabe	Be sure to eat it properly, with lots and lots of gratitude.
-E0406.2	Aunt	Shirabe, honestly... // Boku-kun, there's all the ice you could want, so eat lots. // Living deep in the mountains like this, with no doctor, // if you catch a cold or get stung by a bee, you can't go straight to the hospital, // so we always keep ice ready.
+E0406.2	Aunt	Shirabe, honestly... // Boku-kun, there's all the ice you could want, so eat lots. // Living deep in the mountains like this, with no doctor, // if you catch a cold or get stung by a wasp, you can't go straight to the hospital, // so we always keep ice ready.
 E0406.3	Moe	And what with one thing and another, we've grown very hardy.
 E0406.4	Shirabe, Moe, Boku, Aunt	Hahaha.
-E0406.5	Uncle	That reminds me, Boku-kun, you mustn't go messing with the beehive. // When Uncle was a kid, he once knocked down a beehive with a fishing rod, // and a whole swarm of bees chased him. Oh, he had an awful time of it.
+E0406.5	Uncle	That reminds me, Boku-kun, you mustn't go messing with the wasps' nest. // When Uncle was a kid, he once knocked down a wasps' nest with a fishing rod, // and a whole swarm of wasps chased him. Oh, he had an awful time of it.
 E0406.6	Boku	Yeah, got it, Uncle. // I'll never do anything like that.
 E0406.7	Boku	Auntie, gochisosama!
 E0406.8	Aunt	Why, it was nothing fancy.

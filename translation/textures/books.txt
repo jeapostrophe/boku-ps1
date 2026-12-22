@@ -50,7 +50,7 @@ mzkan@4.name	Loomis's Blue
 mzkan@4.family	Gossamer-wing family
 mzkan@4.size	Wingspan 30 mm
 mzkan@4.food	The caterpillars feed on the ichii oak, of the beech family
-mzkan@4.body	Butterflies that have lived through the winter lay eggs in spring, and in early summer these emerge as new butterflies. It likes to perch on leaves, and on hot midsummer days it comes to the creeks to drink water. Pesticides and typhoons have made it scarce, and it is a rare butterfly, named a Natural Monument on Mount Kasuga in Nara Prefecture.
+mzkan@4.body	Butterflies that have lived through the winter lay eggs in spring, and in early summer these emerge as new butterflies. It likes to perch on leaves, and on hot midsummer days it comes to the creeks to drink water. Pesticides and typhoons have made it scarce, and it is a rare butterfly, named a natural monument on Mount Kasuga in Nara Prefecture.
 
 # --- Insect page 5: Tengu Butterfly. Family named after it, as the Japanese is (English books say snout butterflies). Food plants: enoki is Chinese hackberry (Celtis sinensis); the second reads "ezonoki" on the page (checked against the image), taken to be ezo-enoki, the Ezo hackberry (Celtis jessoensis), which the caterpillars eat. The adults rest on the earth of roads, cliffs and the like: the ground. Susuki is Japanese silver grass.
 mzkan@5.name	Tengu Butterfly

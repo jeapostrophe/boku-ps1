@@ -126,7 +126,7 @@ on in dialogue. Rejected: all as heard (*Hotaru-zawa*, *Kaze no Misaki*).
 | 正解 / 大正解 / はずれ | | Correct! / Exactly right! / Wrong | | | `E4028.0`–`.6` |
 | お墓参り / 命日 / 仏壇 | | visiting the grave / the anniversary of his death / the family altar | | | `E1501.0`, `E1101.2`, `E8011.0` |
 | 終戦記念日 | | the anniversary of the end of the war | | August 15 | `E1420.2` |
-| 花火大会 / 線香花火 | | the fireworks festival / sparklers (*senkō hanabi*) | | | `E0812.0`, `E1131.0` |
+| 花火大会 / 線香花火 | | the fireworks festival / *senko hanabi* (kept, no gloss: it hangs down, forms a glowing bead and drops, which a Western sparkler doesn't) | | | `E0812.0`, `E1131.0` |
 | 浴衣 | yukata | yukata | | | `E1104.6` |
 | お風呂 | ofuro | the bath | | | `E0020.0` |
 | 居候 | isōrō | freeloader (said of Boku, teasing) / staying at (Boku of himself) | lodger | "freeloader" is Moe teasing him; Boku's own day-1 diary page says "I'm staying at Uncle's house" — "freeloader" is too aggressive for a 9-year-old (Jay, 2026-09-24) | `E0832.2`, `nikki@NIKKI_001` |
@@ -222,7 +222,7 @@ where the entry jokes about the *Japanese* name (marked ✎) that line carries b
 | — | 空いています | | Vacant (Jay, 2026-09-24) | | `hhon@5328.60` |
 
 Other creatures in dialogue: ホタル firefly; アリンコ / 働きアリ / 女王アリ ants / worker ants /
-the queen ant; カミキリ虫 longhorn beetle; 地蜂 ground wasp; 蜂の巣 beehive; 月の輪グマ
+the queen ant; カミキリ虫 longhorn beetle; 地蜂 ground wasp; 蜂の巣 wasps' nest (it hangs in the open; the diary draws a paper wasps' comb); 月の輪グマ
 Asian black bear ("moon bear"); 山犬 wild dog; ニホンオオカミ the Japanese wolf; トキ the crested
 ibis (*toki* — Saori's example of what publicity does to a rare animal, `E6000.7`); 山猿 /
 イノシシ mountain monkeys / wild boar; ウグイス bush warbler (its droppings as a face wash,
@@ -339,8 +339,8 @@ Japanese sense — ハンバーグ is a **Hamburg steak**, never a hamburger.
 | かき氷; メロン / イチゴ / レモン / みぞれ / 虹色スペシャル | shaved ice; Melon / Strawberry / Lemon / Mizore (alt. Plain; Q10.7, ruled) / Rainbow Special | `E0404.3`–`.7` |
 | 麦茶 / 自家製 / 味瓜 / トウモロコシ / スイカ | barley tea / homemade / *ajiuri* (a small sweet melon — the line explains it) / corn / watermelon | `E0122.0`, `E0213.3` |
 | おせんべい / サビ抜き / カッパ巻き / ハマチ / マグロ | rice crackers / without wasabi / kappa-maki / hamachi / tuna | `E1503.1`, `E2203.4`–`.13` |
-| 春雨サラダ / ソフト麺 / 揚げパン / コッペ（ちゃん） / 鯨の竜田揚げ / 先割れスプーン / テトラパック / 減量パン | harusame salad (stays Japanese — Jay, 2026-09-21; "school-lunch center" → cafeteria) / soft noodles / fried bread / koppe roll / deep-fried whale / spork / pyramid carton (the tetrahedral school-milk pack; "Tetra Pak" read as a brand — Jay, 2026-09-27) / "diet bread" | the school-lunch conversations, `E0341`, `E0940`–`E1341` |
-| 駄菓子屋 / メンコ（パッチ） / かんしゃく玉 / 爆竹 | penny-candy shop (*dagashiya*) / menko cards ("we call them *patchi* here") / snap caps / firecrackers | `E1740.0`, `E1940.1`, `E2452.0`, `E1907.0` |
+| 春雨サラダ / ソフト麺 / 揚げパン / コッペ（ちゃん） / 鯨の竜田揚げ / 先割れスプーン / テトラパック / 減量パン | harusame salad (stays Japanese — Jay, 2026-09-21; "school-lunch center" → cafeteria) / soft noodles / deep-fried bread / koppe roll / deep-fried whale / spork / pyramid carton (the tetrahedral school-milk pack; "Tetra Pak" read as a brand — Jay, 2026-09-27) / "reduced bread" (a smaller portion, not slimming) | the school-lunch conversations, `E0341`, `E0940`–`E1341` |
+| 駄菓子屋 / メンコ（パッチ） / かんしゃく玉 / 爆竹 | penny-candy shop (*dagashiya*) / menko cards ("we call them *patchi* here") / bang snaps ("snap caps" are dummy cartridges) / firecrackers | `E1740.0`, `E1940.1`, `E2452.0`, `E1907.0` |
 
 The after-dinner menu announcements (`E4028.7`–`.17`) are full menus in the aunt's voice; they
 follow the table above.
@@ -361,7 +361,7 @@ and Gura* · 里見八犬伝 *The Eight Dog Chronicles* (*Satomi Hakkenden*) · 
 ハックルベリーフィン / マークトウェイン Tom Sawyer / Huckleberry Finn / Mark Twain · アポロ /
 アームストロング船長 Apollo / Commander Armstrong · 科学の付録 / 月面車 the free gift with
 *Kagaku* magazine / a lunar rover · コーラのヨーヨー / スーパーボール / 模型飛行機（竹ひご、ニューム管）
-Coca-Cola yo-yos / Super Balls / model planes (bamboo strips, aluminium tube) · 大晦日の歌合戦
+Coca-Cola yo-yos / Super Balls / model planes (bamboo strips, aluminum tube) · 大晦日の歌合戦
 the New Year's Eve song contest (*Kōhaku*) · コタツにみかん mandarins at the kotatsu · ベンツ a
 Benz · ジャンボ機 a jumbo jet · スチュワーデス stewardess · 水泳教室 swimming school · 受験生 /
 進学 / 文化祭 / 教頭 / 給食（センター） exam student / going on to high school / school festival /

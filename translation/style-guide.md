@@ -333,7 +333,7 @@ by their Japanese names, while butterflies, beetles and dragonflies are English 
 (Q10.9; the banner glosses each in English, PLAN `GFX-15`); *mizore* syrup (Q10.7); dishes
 that English-language Japanese cooking already calls by name (*tonkatsu, karaage, gyoza, katsudon, oyakodon, tempura, sashimi, sushi, omurice,
 nikujaga, korokke*); *tanuki, tengu, oni, kappa* (as in *kappa-maki*), *jizō*, *yukata, futon,
-kotatsu, tanabata, tenkara*; invented words (but § 7's two spelled as English). Everything else is English — including
+kotatsu, tanabata, tenkara, senko hanabi*; invented words (but § 7's two spelled as English). Everything else is English — including
 *satoyama*, rendered by sense (Q10.8; Jay, 2026-09-21: "somewhere this rural" where the father
 says it, glossary § 7). All SETTLED 2026-09-20.
 In-line glosses are allowed only for § 8 kind 3; there are no translator's footnotes on screen.

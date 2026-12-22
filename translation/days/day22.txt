@@ -30,7 +30,7 @@ E2212.2	Uncle	I see... seventeen years have gone by already...
 
 # --- E2210: H26 -- the workshop
 E2210.0	Uncle	Boku-kun, I wonder what kind of girl you'll marry someday?
-E2210.1	[SEL]	A glamorous beauty | A zaibatsu heiress | An older woman
+E2210.1	[SEL]	A voluptuous beauty | A zaibatsu heiress | An older woman
 # VOICE E2210.2: really -- carries yappari and the sentence-final zo
 E2210.2	Uncle	I don't think you know what those words mean... but personality is what really matters in a person!
 E2210.3	Uncle	I suppose having money is better than not having it... // Uncle's never been rich, so honestly, I wouldn't know.

@@ -221,11 +221,11 @@ ending events [xneo].
 | 3 | Fishing rod; corn harvest ★; Firefly Creek forbidden after dark | `E0301`, `E0306`, `E0384`, `E0303` |
 | 4 | Shirabe's guided tour ★ — river, Jizō, nectar flowers, the photograph; the watermelon thief and the howl; shaved ice | `E0401`, `E0442`–`E0445`, `E0405`, `E0406` |
 | 5 | Guts and the pact; the uncle is out: the one chance to see the fireflies ★ | `E0551`, `E0502` |
-| 6 | Oversleeps (no calisthenics stamp); the aunt found a firefly in his futon; the hive can come down (any day once he has the rod — `E0205` has no day of its own, and this is when it usually happens); Fat and Specs; sugar bait | `E0605`, `E0620`, `E0205`, `E0650`, `E0604` |
+| 6 | Oversleeps (no calisthenics stamp); the aunt found a firefly in his futon; the wasps' nest can come down (any day once he has the rod — `E0205` has no day of its own, and this is when it usually happens); Fat and Specs; sugar bait | `E0605`, `E0620`, `E0205`, `E0650`, `E0604` |
 | 7 | The hill → kites; Moe's flowers in the forest ★ | `E0701`, `E0733`–`E0786` |
 | 8 | The old axe; "Boku-kun unbanned" from the sisters' room; fireworks from his window | `E0814`, `E0830`, `E0805` |
 | 9– | The giant fish, Ken-bō's fur, the fly ★(catch it); the satellite (day 10: the narrator's sentence begins in movie M120 and ends in the first line of the satellite event (`E1008.0`), whose English picks it up as "...a satellite, flying quietly on, as if gliding."; translation/movies.txt, M120); the log bridge (five days of chopping) | `E0906`, `E0904`, `E1006`, `E1008`, `E0807` |
-| 11 | "Tomorrow is the anniversary"; Moe posts her letter, buys salad oil instead of mirin; yukata and sparklers | `E1101`, `E1102`, `E1121`, `E1104`, `E1171` |
+| 11 | "Tomorrow is the anniversary"; Moe posts her letter, buys salad oil instead of mirin; yukata and senko hanabi | `E1101`, `E1102`, `E1121`, `E1104`, `E1171` |
 | 12 | The monk; "When did he die?" | `E1202`–`E1204`, `E1220` |
 | 13–14 | Cloud shapes at dinner → with Shirabe to the Cape of Winds ★: sunflowers, the beach, asleep on the cape, sunset. The aunt's war story. First meeting with the thing in the woods | `E1304`, `E1402`–`E1406`, `E1420`, `E1306` |
 | 15 | Alone all day (grave visit); the quiz at breakfast; the whale's ear bone and the uncle's story; whale dream | `E1501`–`E1504`, `E1506` |
@@ -336,13 +336,13 @@ said and found in each base [script], and the walkthroughs' route descriptions. 
 | A10 | the big tree past the corn (the snake) | `E2206` |
 | A11 | the fortune-telling Jizō | `E0443` |
 | A12 | the tyre pile (second sight of the ghost; sugar water spilt) | `E2005` [walkthrough] |
-| A13 | the beehive | `E0205` |
+| A13 | the wasps' nest | `E0205` |
 | A14 | the watermelon field | `E0405`, `E0614` |
 | A15 | the nectar flowers | `E0444` |
 | A16 | the fallen bridge / the tree to chop | `E0206`, `E0807` |
 | A17 / A18 | approach to / inside the secret base | `E0254`, `E0650` |
 | B03 | forest path with the yellow flowers | `E0733`, `E0781` |
-| B05 | just beyond the beehive | `E0205`→`MAP B05` |
+| B05 | just beyond the wasps' nest | `E0205`→`MAP B05` |
 | B06 | the old well | `E0809`, `E8062` |
 | B07, B12, C11, D14 | the beetle trees (C11 = the Great Oak) | `E4033`–`E4036`, `E1205` |
 | B10 | the hill (kites; the satellite) | `E0607`, `E4026`, `E1008` |
@@ -364,7 +364,7 @@ said and found in each base [script], and the walkthroughs' route descriptions. 
 ## 8. Story flags, and things that affect the engineering
 
 **Flags evident from the script** (`g_flags[n]`; [script-inference]): 5 morning-glory duty ·
-10 has the rod · 11 hive down · 21 Shirabe's tour done (2 = photo handed over) · 22 watermelon
+10 has the rod · 11 wasps' nest down · 21 Shirabe's tour done (2 = photo handed over) · 22 watermelon
 thief seen (2 = after the howl) · 23 guess-the-dinner game played (the aunt's invitation `E0520`
 changes once it is set; `E0221`'s game setting it is inferred, the setter is not traced) · 25 Guts's pact · 26 went to the fireflies · 30 met all three
 boys · 32 carrying sugar water · 33 reached the hill · 34 kites offered · 37/38 Moe's flowers ·

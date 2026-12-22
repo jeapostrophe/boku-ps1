@@ -30,7 +30,7 @@ E1331.1	Moe	Aww, the bargain sale at Yahaba-ya is over.
 # --- E1340: H04 -- garden corner where Shirabe watches ants
 E1340.0	Boku	After Uri Geller got popular, // weren't there loads of sporks with marks where they'd been bent by force?
 E1340.1	Shirabe	At our school even the teachers were practicing their mind power.
-E1340.2	Shirabe	Still, why is it that you get scolded for eating rice with a spoon at home, // but at school it's allowed?
+E1340.2	Shirabe	Still, why is it that you get scolded for eating your meals with a spoon at home, // but at school it's allowed?
 
 # --- E1341: G06 -- TV room
 E1341.0	Shirabe	Huh... today's Friday the 13th.

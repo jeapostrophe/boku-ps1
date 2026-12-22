@@ -1,7 +1,7 @@
 # day21 (translation/days/README.md)
 # --- E2160: D07 -- Saori's camp
 E2160.0	Boku	If you read so many books all the time, won't your eyes go bad?
-E2160.1	Saori	Better than your brain going bad!
+E2160.1	Saori	Better bad eyes than a bad brain!
 
 # --- E2101: G02 -- breakfast
 E2101.0	Shirabe	Hey, you know what?
@@ -27,7 +27,7 @@ E2112.0	Uncle	Kaoru, beer... ah, never mind. I don't want one after all.
 E2112.1	Uncle	Somehow I haven't been getting enough sleep lately...
 
 # --- E2105: G13 -- Boku's room, after the bath
-E2105.0	Moe	Are you okay? // That felt kind of like an episode called "Moe-neechan's Big Blunder"... // Is your head still spinning?
+E2105.0	Moe	Are you okay? // That felt kind of like an episode called "Moe-neechan's Big Blunder"... // Has your head stopped spinning now?
 E2105.1	Boku	...Mm-hm.
 E2105.2	Moe	Dad got angry at me. He said I'm being reckless right now.
 E2105.3	Boku	...Onee-chan, are you really not going to high school?

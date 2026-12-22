@@ -53,7 +53,7 @@ E0710.0	Boku	Hey, Uncle.
 E0710.1	Uncle	Hm...... What is it?
 E0710.2	Boku	Doesn't the wheel get dizzy?
 E0710.3	Uncle	Ahahaha... Well, Uncle's never been spun round on it himself, so who knows?
-E0710.4	Boku	Could you use the spinning wheel to catch a big dragonfly?
+E0710.4	Boku	Could you use the way the wheel spins to catch a big dragonfly?
 E0710.5	Uncle	No, you could nooot!
 E0710.6	Uncle	The first person who thought of turning a wheel to make rice bowls... // was a wonderful person with a truly flexible mind, wasn't he?
 E0710.7	Boku	Huh? So you didn't invent it, Uncle?
@@ -112,7 +112,7 @@ E0780.3	Boku	Yeah, got it, Onee-chan.
 #     a time). E0787: the map's own auto event. No text on the disc for any of them.
 
 # --- E0786: B03 -- forest path with the yellow flowers
-E0786.0	Moe	It's a yellow globeflower.
+E0786.0	Moe	The yellow globeflowers, okay?
 E0786.1	Moe	Okaaay, thanks.
 E0786.2	Moe	Mm, Boku-kun... I think that's enough of them. // Thanks for helping. // And we got to talk about all sorts of things, so today was really fun.
 E0786.3	Boku	Yeah, it was fun for me too. // ...Onee-chan?

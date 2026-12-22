@@ -3,7 +3,7 @@
 # Every event whose id is E02xx (day = id / 100), in the order the game plays them — except
 # E0221, the guess-the-dinner game, which is day-independent by condition, reachable on day 1,
 # and translated in shared.txt (each event is translated once, days/README.md). E0205 (the
-# beehive) is day-independent by condition too — it needs the fishing rod, so day 3 at the
+# wasps' nest) is day-independent by condition too — it needs the fishing rod, so day 3 at the
 # earliest — but nothing else holds it, so it is here. No E02xx event hands over to an event
 # outside the day: E0205 hands over to map B05 and E0255 to the close-up I04 and back, map
 # changes with no event (scene JSON "handovers"). The day's dinner opens with the shared chorus
@@ -16,7 +16,7 @@
 #
 # Morning: E0202 (after breakfast, forced, 8:00), then free time — E0220 (the washing, before
 # 14:00), E0207 (the trellis, no text), E0210 (the workshop, before 16:00), E0254 / E0255 (the
-# secret base, days 2-4), E0206 (the fallen bridge), E0205 (the beehive, listed with the forest
+# secret base, days 2-4), E0206 (the fallen bridge), E0205 (the wasps' nest, listed with the forest
 # events). Afternoon: E0212 (the living room, 16:00-17:00), E0240 (Shirabe in the garden,
 # before 18:00). Evening: E0204 (after dinner, forced), E0213, E0241.
 
@@ -39,8 +39,8 @@ E0220.2	Aunt	Especially on a lovely day like this... // when I hang out loads an
 E0220.3	Boku	What's that supposed to mean...
 E0220.4	Aunt	Hm-hm. But when you get married too, Boku-kun... // and you get the chance to hang out lots of washing, // you might understand, just a little.
 E0220.5	Boku	You think so?
-E0220.6	Aunt	Mind you, only if you proooperly... // become a husband who can help his wife out.
-E0220.7	Aunt	Hm-hm... It might be a sad life, never understanding as long as you live.
+E0220.6	Aunt	Mind you, unless you proooperly... // become a husband who can help his wife out...
+E0220.7	Aunt	Hm-hm... you might have a sad life, never understanding as long as you live.
 E0220.8	Aunt	Come to think of it, there seems to be someone here... // who still hasn't carried out this morning's promise...
 E0220.9	Aunt	Oh, and Boku-kun... if you keep on being morning-glory captain and don't forget, // then before summer vacation is over and you go home, Auntie will give you a present!
 
@@ -69,9 +69,9 @@ E0255.1	Narrator	It was the remains of watermelons that the watermelon thieves h
 E0206.0	Boku	What... I can't go any farther from heeere.
 E0206.1	Boku	Maybe if I cut down this tree and make a bridge?
 
-# --- E0205: A13 -- the beehive
+# --- E0205: A13 -- the wasps' nest
 E0205.0	Boku	Whoa!
-E0205.1	Narrator	The big beehive swayed back and forth... // It looked as though a few more pokes with the rod would bring it down to the ground...
+E0205.1	Narrator	The big wasps' nest swayed back and forth... // It looked as though a few more pokes with the rod would bring it down to the ground...
 E0205.2	Boku	All right!
 
 # --- E0221: the kitchen (G03), 14:00-17:00, the guess-the-dinner game — in shared.txt (its

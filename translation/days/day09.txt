@@ -38,7 +38,7 @@ E0940.0	Boku	You don't have many friends...
 E0940.1	Shirabe	That's right. Well, excuse me.
 E0940.2	Boku	Why?
 E0940.3	Shirabe	I don't know.
-E0940.4	Shirabe	Maybe because at lunchtime I take the other kids' side dishes and their coffee powder?
+E0940.4	Shirabe	Maybe because at lunchtime I take the other kids' food and their coffee powder?
 
 # --- E0941: G06 -- TV room
 E0941.0	Boku	At school lunch, what kinds of things do you get to put in your milk?

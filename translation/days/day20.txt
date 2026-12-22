@@ -14,7 +14,7 @@ E2006.9	Moe	......
 E2006.10	Uncle	Won't you... tell me why?
 E2006.11	Uncle	J-joints?
 # VOICE E2006.12: absolutely -- translates doshitemo (necessarily, absolutely)
-E2006.12	Uncle	Mm-hm, and besides... // a school record isn't something you absolutely need to go out into the world, // and a girl like you, Moe, could become cultured naturally, without going on to more schooling, I think. // But unless you give yourself some time to sort out what you're thinking now a little more, // I suspect it'll end in something you regret.
+E2006.12	Uncle	Mm-hm, and besides... // a diploma isn't something you absolutely need to go out into the world, // and a girl like you, Moe, could become cultured naturally, without going on to more schooling, I think. // But unless you give yourself some time to sort out what you're thinking now a little more, // I suspect it'll end in something you regret.
 E2006.13	Moe	But you and Mom are so unfair!
 
 # --- E2060: D07 -- Saori's camp

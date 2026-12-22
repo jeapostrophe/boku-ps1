@@ -648,6 +648,16 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
       his playthrough went through the translation reviewer (the strongest model, AGT-7) against
       the Japanese, not hand-patched (Cira block of 2026-12-14). Harmed (was): the player.
 
+- [ ] **[TRN-20]** **Review the whole translation for mistakes with the strongest model (AGT-7).**
+      Jay asked for it after the Opus 5.6 upgrade. DONE 2026-12-21: seven readers took the whole
+      game against the Japanese, the clips, movies and textures included, an eighth looked only for
+      wrong cultural knowledge, and two independent judges ruled; 50 lines changed, 16 findings
+      rejected. Left, both locked words: `E0341.4` ("cafeteria": a reader on reddit pointed out that
+      *kyūshoku sentā* is the central kitchen that cooks for a district's schools), with its NOTE in
+      `day03.txt` and glossary §§ 5 and 6 to follow it; and `tex@M_C15.0` ("High tide": the board
+      says *takashio*, a storm surge). Harmed: the player, told something the game does not say.
+  - **Waits on** Jay (which words for the kitchen and for the sign)
+
 ## Textures
 
 - [x] **[GFX-01]** **TIM round trip.** DONE 2026-09-20 (`boku/tim.py`, `boku/png.py`,

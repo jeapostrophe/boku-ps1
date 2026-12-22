@@ -12,7 +12,7 @@
 # is no calisthenics that day), then E0006 / E0007 (shared.txt). Free time from 8: E0620 (the aunt, the washing line),
 # E0606, E0640 (Shirabe and the ants), E0614 (the uncle in the watermelon field), the secret base
 # — E0650 (forced, the introductions), E0651-E0653 (Guts, Fat, Specs, talked to) — and, once the
-# hive is down, the forest: E0607 (the hill), E0608 / E0609 (the beetle trees). Afternoon: E0612
+# wasps' nest is down, the forest: E0607 (the hill), E0608 / E0609 (the beetle trees). Afternoon: E0612
 # (the uncle home from his watch). Evening: E0604 (after dinner: what beetles eat), E0641 (Shirabe
 # by the television), E0670 (the sugar). E0604, E0607-E0609, E0650-E0653 and E0670 carry day-6
 # ids but are gated by flags, not the date; day 6 is the earliest they normally play.
@@ -159,7 +159,7 @@ E0604.0	Uncle	Gochisosama deshita.
 E0604.1	Shirabe, Moe, Boku, Aunt	Gochisosama deshita.
 E0604.2	Boku	Uncle, what do rhino beetles eat?
 E0604.3	Uncle	Hmm, let's see. For a start, I'd say they like anything sweet.
-E0604.4	Boku	Anything sweet? Do they like candy too?
+E0604.4	Boku	Anything sweet? Do they like cakes and candy too?
 E0604.5	Aunt	Ahaha, however much they like sweet things, // cream puffs and waffles would be wasted on them, wouldn't they? // Sugar water, for example, or the sweet juice left over after eating watermelon... // we used to spread it on sawtooth oaks and honey locusts and go and look in the morning or the evening.
 E0604.6	Boku	Hmm, sugar water... // Hey, what does a sawtooth oak look like?
 E0604.7	Uncle	It's a big, thick tree, with a pattern of huge cracks on the bark, // so I think you'll know it as soon as you see it.

@@ -70,7 +70,7 @@ E1430.3	Moe	Don't tell me... I wrote the address wrong?
 E1431.0	Moe	Tomorrow it'll be August 15 already... // Ahh, I'd like to go to the sea or somewhere...
 E1431.1	Moe	But I can't swim at all... // I once nearly drowned washing my face.
 E1431.2	Moe	How was the Cape of Winds?
-E1431.3	Boku	Yeah, the sunset went into the sea with a sizzle.
+E1431.3	Boku	Yeah, the setting sun went into the sea with a sizzle.
 E1431.4	Moe	Ahaha... that sounds fun.
 E1431.5	Boku	But I... thought about my mom, out on the cape.
 

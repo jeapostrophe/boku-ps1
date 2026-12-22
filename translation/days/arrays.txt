@@ -336,19 +336,19 @@ hhon@5328.41	(unlabelled)	Lord Grasshopper. It jumps dozens of times its own hei
 hhon@5328.42	(unlabelled)	Kutsuwamushi. In the grassy clearings in the woods, it's only the males that go gacha-gacha.
 hhon@5328.43	(unlabelled)	Kusakiri. It likes damp grassland. At night it sings one long jiiii without stopping.
 hhon@5328.44	(unlabelled)	Umaoi. Its song, zuii-cho, sounds like a packhorse man urging his horse along, so it got the name Umaoi, "horse-driver", they say.
-hhon@5328.45	(unlabelled)	Kirigirisu. Its favorite foods are things like leeks and cucumbers. In the heat of the day, it sings gii-chon.
-hhon@5328.46	(unlabelled)	Enma Cricket. It has a scary name, Enma, the king of hell, but it calls in the autumn with a cool voice: koro-koro-rii-rii.
+hhon@5328.45	(unlabelled)	Kirigirisu. Its favorite foods are things like long green onions and cucumbers. In the heat of the day, it sings gii-chon.
+hhon@5328.46	(unlabelled)	Enma Cricket. It has a scary name, Enma, the king of hell, but it calls the autumn here with a cool, clear voice: koro-koro-rii-rii.
 hhon@5328.47	(unlabelled)	Kusahibari. In summer by day, in autumn by night, it sings gently: firiririri.
 hhon@5328.48	(unlabelled)	Suzumushi. Its old name was Matsumushi, and now it's called Suzumushi. Which name does it like better?
 hhon@5328.49	(unlabelled)	Matsumushi. Its old name was Suzumushi, and now it's called Matsumushi. A confusing relationship.
 hhon@5328.50	(unlabelled)	Nii-nii-zemi. Cherry tree trunks are its favorite. It has a kind of unusual song: chiii-iii.
 hhon@5328.51	(unlabelled)	Abura-zemi. In a racket like boiling oil, "abura", it sings with all its might. Twice as hot: summer in full swing.
 hhon@5328.52	(unlabelled)	Ezo-zemi. It likes pine and cedar trees. It perches head-down on the trunk and drones a low giii.
-hhon@5328.53	(unlabelled)	Higurashi. It likes dim thickets. When evening comes, it sings kana-kana-kana, so sadly.
+hhon@5328.53	(unlabelled)	Higurashi. It likes dim mixed woods. When evening comes, it sings kana-kana-kana, so sadly.
 hhon@5328.54	(unlabelled)	Min-min-zemi. Min-min-min-min, it sings and sings, but its life is only two weeks. Min-min-min-min... how sad.
 hhon@5328.55	(unlabelled)	Tsukutsuku-boshi. Lots of them come out in the second half of August, so they call it the cicada that announces autumn.
 hhon@5328.56	(unlabelled)	Miyama Stag Beetle ♀. The females work hard too, laying eggs so there'll be lots of stag beetles to catch next year too. Good for them!
-hhon@5328.57	(unlabelled)	Giant Stag Beetle ♀. No big horns, but for sheer body size, it won't lose to the other males!
+hhon@5328.57	(unlabelled)	Giant Stag Beetle ♀. No big horns, but for sheer body size, it won't lose to the males of other kinds!
 hhon@5328.58	(unlabelled)	Saw Stag Beetle ♀. However small it is, it worked hard for two or three years inside a rotting log, from egg to grown beetle.
 # VOICE hhon@5328.59: just -- translates tada no (only a plain scarab)
 hhon@5328.59	(unlabelled)	Rhinoceros Beetle ♀. The female is small, after all, with no horn, so it's weak. At first glance, just a plain scarab.

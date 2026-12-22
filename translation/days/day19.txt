@@ -69,7 +69,7 @@ E1931.1	Moe	I'm going to make the most of this chance... and go all out on a die
 
 # --- E1940: H04 -- garden corner where Shirabe watches ants
 E1940.0	Shirabe	What kind of things do they sell at the penny-candy shop in your town?
-E1940.1	Boku	Menko cards and balls and snap caps.
+E1940.1	Boku	Menko cards and balls and bang snaps.
 E1940.2	Shirabe	Oh, is that all? Nothing but things you can't eat. // I got along perfectly well to this age without ever having any of those...
 E1940.3	Boku	Whoa, country kids really don't know about penny-candy shops.
 E1940.4	Shirabe	That's right.

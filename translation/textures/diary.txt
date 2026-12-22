@@ -28,8 +28,8 @@ nikki@NIKKI_005	Auntie took my picture. She took it with me making a V sign. Eve
 nikki@NIKKI_006	Uncle was out, so I snuck out of the house to catch fireflies. Even when their bottoms light up, they don't get burned.
 # --- NIKKI_007: generic, a huge fish
 nikki@NIKKI_007	I caught a really, really big fish. I was so surprised I wet my pants a little.
-# --- NIKKI_008: knocking down the beehive
-nikki@NIKKI_008	When I poked the beehive with the rod and knocked it down, the bees were surprised. I was surprised too.
+# --- NIKKI_008: knocking down the wasps' nest
+nikki@NIKKI_008	When I poked the wasps' nest with the rod and knocked it down, the wasps were surprised. I was surprised too.
 # --- NIKKI_010: the first stag beetle
 nikki@NIKKI_010	At last I caught a stag beetle. It's black and pretty cool. It's my Bug Number One!
 # --- NIKKI_011: flying Uncle's kite on the hill
@@ -88,8 +88,8 @@ nikki@NIKKI_036	Dark, dark, the bottom of the well. Scary, scary, a ghost is goi
 nikki@NIKKI_037	In the pond. A big yamame gleamed, all slippery. I bet it was looking at me.
 # --- NIKKI_038: day 11, the yukata
 nikki@NIKKI_038	The yukata smells like the clothes chest. It reminds me of Grandma's house. I wonder how the fat calico cat is doing.
-# --- NIKKI_039: day 11, sparklers
-nikki@NIKKI_039	The glow of the sparklers. Even a kid in grade school gets sad, in his own way... I gaze long at how fleeting it is.
+# --- NIKKI_039: day 11, senko hanabi
+nikki@NIKKI_039	The glow of the senko hanabi. Even a kid in grade school gets sad, in his own way... I gaze long at how fleeting it is.
 # --- NIKKI_040: bug sumo against a big rhino beetle
 nikki@NIKKI_040	A rhino beetle that breaks the rules. It's huge and it's heavy, it's a real handful. It sure does some flashy stuff!
 # --- NIKKI_041: the log bridge finished

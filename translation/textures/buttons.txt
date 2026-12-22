@@ -30,7 +30,7 @@ btn@SUB.belongings	Stuff
 btn@SUB.kite	Fly a // Kite
 btn@SUB.tackle	Fishing // Tackle
 btn@SUB.cage	Bug // Cage
-btn@SUB.empty_handed	Hands // Free
+btn@SUB.empty_handed	Empty // Hands
 btn@SUB.net	Bug // Net
 btn@SUB.back	Back
 
@@ -60,14 +60,14 @@ btn@M_S01100.close	Close
 btn@MZ02.cage	Bug // Cage
 btn@MZ02.release	Release
 btn@MZ02.magnifier	Magnifier
-btn@MZ02.medicine	Medicine
+btn@MZ02.medicine	Chemical
 btn@MZ02.syringe	Syringe
-btn@MZ02.collecting_box	Bug // Box
+btn@MZ02.collecting_box	Display // Box
 btn@MZ02.remove_specimen	Take // Out
 btn@MZ02.prev_page	Prev
 btn@MZ02.next_page	Next
 btn@SAMP.species_list	Species // List
-btn@SAMP.medicine	Medicine
+btn@SAMP.medicine	Chemical
 btn@SAMP.syringe	Syringe
 
 # --- the radio-exercise attendance card (PK_ITM, item 0x6c), set in Sprout: its title beside

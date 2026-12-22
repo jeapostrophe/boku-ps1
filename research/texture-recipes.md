@@ -420,13 +420,13 @@ size of the sprite, each checked against its measured bytes first. A sprite may 
 | screen | balloons | how |
 |---|---|---|
 | diary desk (`NIKKI_W`) | おやすみ *Good // night* | widened 4 (atlas entry 6, 12 bytes in front of the TIM); the idle hint, drawn at (40, 16) while `0x80047E50` is set, after 61 frames with no input |
-| desk (`SUB`, CLUT 1 slices 2–3; table 0xB4 in front of the texture) | the tackle, cage, glove and net band (page 14, rows 211–250) repacked: tackle +12, glove +4, the others moved right; *Stuff* (Belongings), kite and back fit as they are | `SUB.BIN` is loaded once at boot (resident), so a state saved on another image shows the old desk |
+| desk (`SUB`, CLUT 1 slices 2–3; table 0xB4 in front of the texture) | the tackle, cage, glove and net band (page 14, rows 211–250) repacked: tackle +12, the empty-handed glove +8, the others moved right (the net ends at column 508 of 512); *Stuff* (Belongings), kite and back fit as they are | `SUB.BIN` is loaded once at boot (resident), so a state saved on another image shows the old desk |
 | the bag (`PK_WAL`) | *Stuff* (Belongings) fits as it is; the two page balloons +4, moved into the empty rows 154–239 of page 14 | the page balloons are drawn only by an idle hint nothing calls (recon); built so no Japanese is left if it is |
 | kite record (`TK_WAL`) | *Fly a // Kite* | fits |
 | fishing record (`FS_WAL`, 4bpp, CLUT 0) | *Fishing // Tackle* in Bean | no free texels measured |
 | kite book (`TZICON`, a true 4bpp TIM 12 VRAM words wide) | *Make*, fits as it is | no free texels |
 | bug sumo (`M_S01100` `0x164b4`, CLUT 2; `MUSI.OVL` 22-byte records from `0x8007A538`, `{u16 semi, s16 x, y, u8 u, v, u16 w, h, u16 tpage x, y, clut x, y, u8 depth, abr}`, one per balloon in each of the two tables) | *Release* +12 and *Bug // Rank* +8 into the free x 484–511; the rest fit; the trade plate (4bpp, slice 3, record `0x8007A7B4`) +10 for *Trade* (35 px), set by the `plate` recipe (its ground is a checkerboard: refilled from donors an even number of steps away, only its text area, not the arrow); the とじる board (8bpp, CLUT 5, records `0x8007A742`, `0x8007A786`) by the `plank` recipe, its punched-through Japanese transparent | the stone on this screen is drawn through a CLUT not in its TIM |
-| insect box (`MZ02`, CLUT 4, the same texture as `SAMP.BIN`'s copy; `SAMP` `0x14e48`, CLUT 6 slices 0–1) | *Bug // Cage*, *Bug // Box*, *Take // Out* and the page pencils' *Prev* / *Next* (Jay, 2026-09-24) in the game's glyphs; the rest in Bean | no free texels (one 44×40 slot at x 684, y 160, and nothing wider) |
+| insect box (`MZ02`, CLUT 4, the same texture as `SAMP.BIN`'s copy; `SAMP` `0x14e48`, CLUT 6 slices 0–1) | *Bug // Cage*, *Take // Out* and the page pencils' *Prev* / *Next* (Jay, 2026-09-24) in the game's glyphs; the rest in Bean | no free texels (one 44×40 slot at x 684, y 160, and nothing wider) |
 
 **The insect cage** (`MITIM`, a true 4bpp sheet, 10 CLUTs). Its sprite table is `KAGO_UV.BIN`
 (`u32 18`, then the table's 12-byte entries): `cage_init` (`0x80043468`) loads `MITIM` to VRAM

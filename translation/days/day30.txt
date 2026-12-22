@@ -53,7 +53,7 @@ E3024.7	Aunt	All right. Then, Boku-kun, you look over toward the sea... // But d
 E3024.8	Boku	Yeah, I know.
 E3024.9	Aunt	Shirabe... Shirabe-chaaan...
 
-# --- E3034: B05 -- just beyond the beehive
+# --- E3034: B05 -- just beyond the wasps' nest
 E3034.0	Moe	Have you found Shirabe yet?
 E3034.1	Moe	I see...
 E3034.2	Moe	Honestly... making everyone worry like this. She's such an idiot.
@@ -107,7 +107,7 @@ E3042.2	Shirabe	Huh! Who's disappeared?
 E3042.3	Boku	You. Pip. Squeak.
 E3042.4	Shirabe	What's that supposed to mean?
 E3042.5	Boku	Anyway, why don't you go home?
-E3042.6	Shirabe	No! I've got something to do here. // More importantly, did you see my ribbon lying near the house? // I lost it this morning... I tie it on with a rubber band.
+E3042.6	Shirabe	No! I've got something to do here. // More importantly, did you see my ribbon lying near the house? // I lost it this morning... I'm using a rubber band instead.
 E3042.7	Boku	...Everyone's worried.
 E3042.8	Shirabe	You're so persistent... Do something about it, you're my servant, my ge-Boku, aren't you!
 E3042.9	Boku	...What's that supposed to mean?
