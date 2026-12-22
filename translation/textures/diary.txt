@@ -9,6 +9,10 @@
 # page and takes no entry. Translated in the TRN-04 maximal session (2026-09-24) from the
 # page images, each with the scene that proposes the page, and reviewed against the Japanese.
 # Pages 072-099 are the generic pool (a day when nothing happened) and carry one text.
+#
+# After a ` // `, a caption: the English of what is written inside the page's drawing, which
+# stays as Boku drew it (Jay, 2026-12-21). In single quotes, because it is not part of the day's
+# entry. It is set under the entry, a blank line between them when the page has room.
 
 # --- NIKKI_001: day 1, Mom's baby and staying at Uncle's
 # NOTE NIKKI_001: isoro is "staying at" here, not glossary 3's "freeloader": Boku says it of
@@ -47,11 +51,13 @@ nikki@NIKKI_016	The morning glory I grew bloomed. It bloomed really pretty. But 
 # NOTE NIKKI_017: "doppun" is the sound of something heavy plunging into water. "Transformed" is henshin, the word for a TV hero's transformation.
 nikki@NIKKI_017	Kerplunk, kerplunk. The sun sank into the sea. It transformed into seven colors. It's a secret.
 # --- NIKKI_018: naming clouds, hungry, missing Mom
-nikki@NIKKI_018	I looked at the sky and thought up names for the newest model of clouds. Sometimes I got hungry, and sometimes I wanted to see Mom.
+# NOTE NIKKI_018: written in the drawing: sanma / ebi furai / sofuto kuriimu / okaasan. "fried" shrimp lost its adjective to the page's one free line; the drawing shows the batter.
+nikki@NIKKI_018	I looked at the sky and thought up names for the newest model of clouds. Sometimes I got hungry, and sometimes I wanted to see Mom. // 'Sanma, shrimp, soft serve, Mom'
 # --- NIKKI_020: day 15, alone in the house
 nikki@NIKKI_020	Today I looked after the house. By myself, all alone. By myself, all alone. I'm not lonely or anything.
 # --- NIKKI_021: the whale's ear bone
-nikki@NIKKI_021	That mystery object was, would you believe it, a whale's ear bone. Hey, tell me stories of the far, far away sea.
+# NOTE NIKKI_021: written in the drawing: boku.
+nikki@NIKKI_021	That mystery object was, would you believe it, a whale's ear bone. Hey, tell me stories of the far, far away sea. // 'Boku'
 # --- NIKKI_022: the thing in the woods howled
 nikki@NIKKI_022	There was something weird in the woods, and it howled at me. Anyway, it's scary. I ran away as fast as I could.
 # --- NIKKI_023: the swing
@@ -67,9 +73,11 @@ nikki@NIKKI_026	Huff, puff, labor is tough. I helped Uncle in the field. What a 
 # NOTE NIKKI_027: "gakin-gakin" is the hard, icy grind of the shaver; rendered "crunch, crunch".
 nikki@NIKKI_027	Crunch, crunch, shaved ice. If you pour on lots of strawberry and melon syrup, your tongue turns the color of a space alien.
 # --- NIKKI_028: the watermelon thief got away
-nikki@NIKKI_028	The watermelon thief sure is fast at running away. Next time I'm definitely not letting him get away. I think.
+# NOTE NIKKI_028: written in the drawing: suta-kora-sassa.
+nikki@NIKKI_028	The watermelon thief sure is fast at running away. Next time I'm definitely not letting him get away. I think. // 'Scurry, scurry!'
 # --- NIKKI_029: the pact with Guts, the watermelon thief
-nikki@NIKKI_029	I ended up making friends with a thief... Life is like that.
+# NOTE NIKKI_029: written in the drawing: hannin.
+nikki@NIKKI_029	I ended up making friends with a thief... Life is like that. // 'The culprit'
 # --- NIKKI_030: what rhino beetles eat
 # NOTE NIKKI_030: "rhino beetles", as Boku says it in the dinner scene (E0604.2); the glossary allows it in the boys' mouths. The last clause is the child's aside that "us" too forget to brush and get told off.
 nikki@NIKKI_030	Rhino beetles love sweet things. Huh, they're the same as us. Forgetting to brush our teeth and getting scolded.
@@ -135,7 +143,8 @@ nikki@NIKKI_057	Uncle, Auntie, happy wedding anniversary. You two will be happy 
 # --- NIKKI_058: day 22, the snake
 nikki@NIKKI_058	I hate snakes. But I like eel, so it's difficult.
 # --- NIKKI_059: the photograph from Saori's camera
-nikki@NIKKI_059	The big operation: a success? A failure? What was in the photo was a Japanese wolf.
+# NOTE NIKKI_059: written in the drawing: ookami.
+nikki@NIKKI_059	The big operation: a success? A failure? What was in the photo was a Japanese wolf. // 'Wolf'
 # --- NIKKI_060: the book from the shelter was an English dictionary
 # NOTE NIKKI_060: Boku calls the air-raid shelter "doukutsu", a cave; kept as he writes it. "Would you believe it" is nanto, as on NIKKI_021.
 nikki@NIKKI_060	The secret book I found in the cave. A child's treasure from during the war. It was, would you believe it, an English dictionary.
@@ -169,56 +178,77 @@ nikki@NIKKI_072	Today was a wonderful day of nothing at all.
 # --- NIKKI_073: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_073	Today was a wonderful day of nothing at all.
 # --- NIKKI_074: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_074	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_074: written in the drawing: tsubo / ojisan-saku.
+nikki@NIKKI_074	Today was a wonderful day of nothing at all. // 'A pot. Made by Uncle.'
 # --- NIKKI_075: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_075	Today was a wonderful day of nothing at all.
 # --- NIKKI_076: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_076	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_076: written in the drawing: kaku koto ga nai node inu o kaite mita. / itsumo bero ga deteru.
+nikki@NIKKI_076	Today was a wonderful day of nothing at all. // 'I had nothing to draw, so I tried drawing the dog. His tongue is always hanging out.'
 # --- NIKKI_077: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_077	Today was a wonderful day of nothing at all.
 # --- NIKKI_078: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_078	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_078: written in the drawing: jitto te o miru. Word for word the last line of Ishikawa Takuboku's tanka on working and staying poor, quoted on a day of nothing at all.
+nikki@NIKKI_078	Today was a wonderful day of nothing at all. // 'I gaze long at my hand.'
 # --- NIKKI_079: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_079	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_079: written in the drawing: tatami no me.
+nikki@NIKKI_079	Today was a wonderful day of nothing at all. // 'The weave of the tatami'
 # --- NIKKI_080: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_080	Today was a wonderful day of nothing at all.
 # --- NIKKI_081: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_081	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_081: written in the drawing: himawari no happa to tane.
+nikki@NIKKI_081	Today was a wonderful day of nothing at all. // 'A sunflower leaf and a seed.'
 # --- NIKKI_082: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_082	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_082: written in the drawing: ramune no biidama doko kara ireta?
+nikki@NIKKI_082	Today was a wonderful day of nothing at all. // 'The marble in the ramune: where did they put it in?'
 # --- NIKKI_083: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_083	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_083: written in the drawing: sara / ojisan-saku.
+nikki@NIKKI_083	Today was a wonderful day of nothing at all. // 'A plate. Made by Uncle.'
 # --- NIKKI_084: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_084	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_084: written in the drawing: suika / shio.
+nikki@NIKKI_084	Today was a wonderful day of nothing at all. // 'Watermelon. Salt.'
 # --- NIKKI_085: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_085	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_085: written in the drawing: mada midoriiro no kaki. / heta dake ookii.
+nikki@NIKKI_085	Today was a wonderful day of nothing at all. // 'Persimmons, still green. Only their caps are big.'
 # --- NIKKI_086: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_086	Today was a wonderful day of nothing at all.
 # --- NIKKI_087: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_087	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_087: written in the drawing: kaba ja nai yo. The drawing is the pig-shaped mosquito-coil holder, which the page does not name.
+nikki@NIKKI_087	Today was a wonderful day of nothing at all. // 'It's not a hippo.'
 # --- NIKKI_088: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_088	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_088: written in the drawing: teppen-yama.
+nikki@NIKKI_088	Today was a wonderful day of nothing at all. // 'Mt. Teppen'
 # --- NIKKI_089: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_089	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_089: written in the drawing: te o arau mizu ga deru.
+nikki@NIKKI_089	Today was a wonderful day of nothing at all. // 'Water for washing your hands comes out.'
 # --- NIKKI_090: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_090	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_090: written in the drawing: tomato no katachi koseiteki.
+nikki@NIKKI_090	Today was a wonderful day of nothing at all. // 'The shapes of tomatoes: full of personality'
 # --- NIKKI_091: generic, the same words as NIKKI_072 (a different picture)
 nikki@NIKKI_091	Today was a wonderful day of nothing at all.
 # --- NIKKI_092: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_092	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_092: written in the drawing: sudare / dekkai norimaki tsukureru.
+nikki@NIKKI_092	Today was a wonderful day of nothing at all. // 'A bamboo blind. You could make a huge sushi roll.'
 # --- NIKKI_093: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_093	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_093: written in the drawing: mugicha / chotto shoppai.
+nikki@NIKKI_093	Today was a wonderful day of nothing at all. // 'Barley tea. A little salty.'
 # --- NIKKI_094: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_094	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_094: written in the drawing: togetoge kyuuri.
+nikki@NIKKI_094	Today was a wonderful day of nothing at all. // 'Prickly, prickly cucumbers.'
 # --- NIKKI_095: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_095	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_095: written in the drawing: ari no koushin daa.
+nikki@NIKKI_095	Today was a wonderful day of nothing at all. // 'It's the march of the ants!'
 # --- NIKKI_096: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_096	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_096: written in the drawing: unko tobashi.
+nikki@NIKKI_096	Today was a wonderful day of nothing at all. // 'Poop flicking'
 # --- NIKKI_097: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_097	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_097: written in the drawing: nan tsubu aru kana.
+nikki@NIKKI_097	Today was a wonderful day of nothing at all. // 'I wonder how many kernels there are.'
 # --- NIKKI_098: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_098	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_098: written in the drawing: morokoshi chaahan umai rashii.
+nikki@NIKKI_098	Today was a wonderful day of nothing at all. // 'Corn fried rice. It's good, they say.'
 # --- NIKKI_099: generic, the same words as NIKKI_072 (a different picture)
-nikki@NIKKI_099	Today was a wonderful day of nothing at all.
+# NOTE NIKKI_099: written in the drawing: oyogeru you ni naritai na. / daiku-san / gennou. Unsaid, as on the page: kanazuchi, a hammer, is also someone who cannot swim.
+nikki@NIKKI_099	Today was a wonderful day of nothing at all. // 'I wish I could swim. A carpenter's hammer.'
 # --- NIKKI_100: generic, kept for the last day when every earlier page was generic
 nikki@NIKKI_100	This summer vacation was a wonderful summer vacation of nothing at all.

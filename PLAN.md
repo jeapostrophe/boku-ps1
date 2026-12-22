@@ -648,15 +648,15 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
       his playthrough went through the translation reviewer (the strongest model, AGT-7) against
       the Japanese, not hand-patched (Cira block of 2026-12-14). Harmed (was): the player.
 
-- [ ] **[TRN-20]** **Review the whole translation for mistakes with the strongest model (AGT-7).**
-      Jay asked for it after the Opus 5.6 upgrade. DONE 2026-12-21: seven readers took the whole
+- [x] **[TRN-20]** **Review the whole translation for mistakes with the strongest model (AGT-7).**
+      DONE 2026-12-21, asked for by Jay after the Opus 5.6 upgrade. Seven readers took the whole
       game against the Japanese, the clips, movies and textures included, an eighth looked only for
-      wrong cultural knowledge, and two independent judges ruled; 50 lines changed, 16 findings
-      rejected. Left, both locked words: `E0341.4` ("cafeteria": a reader on reddit pointed out that
-      *kyūshoku sentā* is the central kitchen that cooks for a district's schools), with its NOTE in
-      `day03.txt` and glossary §§ 5 and 6 to follow it; and `tex@M_C15.0` ("High tide": the board
-      says *takashio*, a storm surge). Harmed: the player, told something the game does not say.
-  - **Waits on** Jay (which words for the kitchen and for the sign)
+      wrong cultural knowledge, and two independent judges ruled: 50 lines changed (`d0432f5`), 16
+      findings rejected. Jay's answers (Cira Q-7 to Q-9): `E0341.4` "A school lunch without harusame
+      salad?" (*kyūshoku sentā* is a central kitchen; a reader on reddit caught "cafeteria"), the
+      beach sign `tex@M_C15.0` "Storms", and captions for the Japanese lettered inside 26 of the
+      diary's drawings (`page_lines`, `translation/textures/diary.txt`). Harmed (was): the player,
+      told something the game does not say.
 
 ## Textures
 
@@ -774,7 +774,7 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
 - [x] **[GFX-09]** **The beach notice — reworded.** DONE 2026-09-24 (`86cb8a7`): seen on Beetle,
       the board is frontal wood, painted not captioned, in both map variants (`M_C15000`, which
       day 1 loads, and `M_C15100`). `beach_notice` in `boku/texture_text.py` paints
-      `translation/textures/signs.txt` — "High tide / No swimming", worded to fit the part of the
+      `translation/textures/signs.txt` — "High tide / No swimming" ("Storms" since `TRN-20`), worded to fit the part of the
       board on screen (Jay, 2026-09-24) — shifting a line left to end on the last visible column
       and refusing one that still does not fit; texture edits inside a map the translation
       rebuilds are carried into the rebuild (`reinsert.plan(carry=…)`). Proven by

@@ -37,7 +37,7 @@ and what the build does to it, is `research/texture-recipes.md`.
 | [sumo.txt](sumo.txt) | a bug-sumo bout: the stamina plate, the rank chalked on the desk, the winning-move banner (`sumo@<part>.<key>`) | PLAN `GFX-12` |
 | [kite.txt](kite.txt) | kite flying's HUD: the three labels over its compass and its numbers (`kite@hud.<key>`) | PLAN `GFX-13` |
 | [books.txt](books.txt) | the insect book and the kite book, one row per field of a page (`mzkan@<n>.<field>`, `tzkan@<n>.<field>`) | PLAN `GFX-06` |
-| [diary.txt](diary.txt) | the picture diary, one entry per page id (`nikki@NIKKI_nnn`), every page but the dummy `NIKKI_000` | PLAN `GFX-04`, `TRN-04` |
+| [diary.txt](diary.txt) | the picture diary, one entry per page id (`nikki@NIKKI_nnn`), every page but the dummy `NIKKI_000`; after a ` // `, a caption for what is written inside the drawing | PLAN `GFX-04`, `TRN-04` |
 
 To change a string, edit it here and run `./make.sh textures check` (add `--out
 work/textures-en` to look at the result), then `./make.sh build-days`; the build prints which

@@ -339,7 +339,7 @@ Japanese sense — ハンバーグ is a **Hamburg steak**, never a hamburger.
 | かき氷; メロン / イチゴ / レモン / みぞれ / 虹色スペシャル | shaved ice; Melon / Strawberry / Lemon / Mizore (alt. Plain; Q10.7, ruled) / Rainbow Special | `E0404.3`–`.7` |
 | 麦茶 / 自家製 / 味瓜 / トウモロコシ / スイカ | barley tea / homemade / *ajiuri* (a small sweet melon — the line explains it) / corn / watermelon | `E0122.0`, `E0213.3` |
 | おせんべい / サビ抜き / カッパ巻き / ハマチ / マグロ | rice crackers / without wasabi / kappa-maki / hamachi / tuna | `E1503.1`, `E2203.4`–`.13` |
-| 春雨サラダ / ソフト麺 / 揚げパン / コッペ（ちゃん） / 鯨の竜田揚げ / 先割れスプーン / テトラパック / 減量パン | harusame salad (stays Japanese — Jay, 2026-09-21; "school-lunch center" → cafeteria) / soft noodles / deep-fried bread / koppe roll / deep-fried whale / spork / pyramid carton (the tetrahedral school-milk pack; "Tetra Pak" read as a brand — Jay, 2026-09-27) / "reduced bread" (a smaller portion, not slimming) | the school-lunch conversations, `E0341`, `E0940`–`E1341` |
+| 春雨サラダ / ソフト麺 / 揚げパン / コッペ（ちゃん） / 鯨の竜田揚げ / 先割れスプーン / テトラパック / 減量パン | harusame salad (stays Japanese — Jay, 2026-09-21; a *kyūshoku sentā* is a central kitchen, never a "cafeteria": "a school lunch" in `E0341.4`, Jay, 2026-12-21) / soft noodles / deep-fried bread / koppe roll / deep-fried whale / spork / pyramid carton (the tetrahedral school-milk pack; "Tetra Pak" read as a brand — Jay, 2026-09-27) / "reduced bread" (a smaller portion, not slimming) | the school-lunch conversations, `E0341`, `E0940`–`E1341` |
 | 駄菓子屋 / メンコ（パッチ） / かんしゃく玉 / 爆竹 | penny-candy shop (*dagashiya*) / menko cards ("we call them *patchi* here") / bang snaps ("snap caps" are dummy cartridges) / firecrackers | `E1740.0`, `E1940.1`, `E2452.0`, `E1907.0` |
 
 The after-dinner menu announcements (`E4028.7`–`.17`) are full menus in the aunt's voice; they
@@ -365,7 +365,7 @@ Coca-Cola yo-yos / Super Balls / model planes (bamboo strips, aluminum tube) · 
 the New Year's Eve song contest (*Kōhaku*) · コタツにみかん mandarins at the kotatsu · ベンツ a
 Benz · ジャンボ機 a jumbo jet · スチュワーデス stewardess · 水泳教室 swimming school · 受験生 /
 進学 / 文化祭 / 教頭 / 給食（センター） exam student / going on to high school / school festival /
-vice-principal / school lunch (centre) · 小樽 / 杉並区役所 / 金沢 / 仙台七夕 / 四国 Otaru /
+vice-principal / school lunch (*sentā*: the central kitchen that cooks it) · 小樽 / 杉並区役所 / 金沢 / 仙台七夕 / 四国 Otaru /
 Suginami ward office / Kanazawa / the Sendai Tanabata festival / Shikoku · 明治 the Meiji era ·
 昭和十七年 Showa 17 (Q10.2, ruled: no year gloss) · 太平洋戦争 the Pacific War · 青年団 the village youth association ·
 ニュータウン a "new town" · モラトリアム "moratorium" (the 1970s vogue word for postponed

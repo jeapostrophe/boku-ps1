@@ -260,8 +260,9 @@ DIARY_MODE = mode_set_pokes(FIELD.DIARY_MODE)
 """The desk with the diary open, the cursor on its good-night button."""
 DIARY_PAGE_ID = 0x8004612C
 """`g_diary_today`: the page tonight opens (`research/text-outside-events.md`)."""
-DIARY_PAGES = ("072", "064")
-"""A generic page, and the page whose entry is longest (it fills all five lines)."""
+DIARY_PAGES = ("072", "064", "076")
+"""A generic page, the page whose entry is longest (it fills all five lines), and a generic
+page whose caption fills the rest of them."""
 DIARY_PRESSES = [(FIELD.MODE_SET_AT + at, "CIRCLE") for at in FIELD.DIARY_PRESSES]
 """Good night -> "write the diary and sleep?" -> yes: tonight's page opens."""
 DIARY_SHOT = FIELD.MODE_SET_AT + FIELD.DIARY_OPEN

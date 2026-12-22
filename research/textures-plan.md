@@ -198,7 +198,7 @@ which is the case for translating them; the model-kit box stays Japanese by Jay'
 
 ### The beach notice — `M_C15000` and `M_C15100`, **P** (was **S**)
 
-The notice board about high tides and swimming is painted into the **map-background atlas** of
+The notice board about storm surges and swimming is painted into the **map-background atlas** of
 the path down to the beach, drawn through CLUT 5 where the atlas's CLUT 0 shows noise. The audit
 put it at an angle and chose a caption beside it (**S**). Seen on Beetle (2026-09-23,
 [texture-recipes.md](texture-recipes.md) § `M_C15`) that is wrong: the board is **frontal** dark

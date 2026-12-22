@@ -376,7 +376,7 @@ RULES: list[tuple[str, str, str, str, str, str, str]] = [
         "several lines",
         "paint on a board",
         "medium (frontal board, wood grain)",
-        "beach notice board about high tides and swimming; the same board in both variants "
+        "beach notice board about storm surges and swimming; the same board in both variants "
         "of the map (C15000, C15100)",
     ),
     (

@@ -285,8 +285,12 @@ serve more than one day. For each entry it:
   (`diary.SHADED_PAGES`) are expected there and nowhere else, and any other extra column is
   refused; the redraw keeps them because each column keeps its own background;
 * redraws it (`redraw_page`) and refuses an entry that wraps past the five lines, has a word
-  wider than a line, uses a character the glyph sheet cannot draw, or a ` // ` — every refused
-  page reported at once.
+  wider than a line, or uses a character the glyph sheet cannot draw — every refused page
+  reported at once.
+
+26 pages have words lettered inside the drawing, which is never repainted. Their English is a
+**caption** (Jay, 2026-12-21): the entry's text, ` // `, then the caption, which `page_lines`
+sets below the entry with a blank line between them when the five lines allow it.
 
 `./make.sh textures check` runs the same build without writing an image (`--out DIR` writes
 each rebuilt page as a PNG to look at) — the per-page lint a translator runs; `boku build

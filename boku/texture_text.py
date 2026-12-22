@@ -787,10 +787,11 @@ def _diary_page(pages: dict[str, Texture], entry: Entry, face: Face) -> list[Byt
             f"{entry.where}: {page}'s panel is not the one the diary recipe was measured "
             f"on -- {'; '.join(notes)}"
         )
-    if LINE_BREAK in entry.text:
+    parts = entry.text.split(diary_mod.CAPTION_BREAK)
+    if len(parts) > 2 or any("//" in part for part in parts):
         raise TextureTextError(
-            f"{entry.where}: a diary entry is one paragraph; `{LINE_BREAK.strip()}` would be "
-            f"drawn as slashes"
+            f"{entry.where}: a page takes its entry and one caption, set apart by one "
+            f"`{diary_mod.CAPTION_BREAK.strip()}`"
         )
     width = diary_mod.PANEL.text_width
     for word in entry.text.split():

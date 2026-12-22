@@ -144,10 +144,11 @@ E0341.0	Shirabe	I only just ate, but I'm already hungry. // Aww, I want the haru
 E0341.1	Boku	What's that?
 E0341.2	Shirabe	...Huh? You don't know it?
 E0341.3	Boku	Huh?
-E0341.4	Shirabe	A cafeteria without harusame salad? Where you come from is a hundred years behind the times.
+E0341.4	Shirabe	A school lunch without harusame salad? Where you come from is a hundred years behind the times.
 E0341.5	Shirabe	You know...
 E0341.6	Boku	What?
 E0341.7	Shirabe	...Never mind.
 # NOTE E0341.0, .4: harusame salad stays "harusame salad" (Jay, 2026-09-21: it should stay
-#   Japanese); kyushoku sentaa → "cafeteria" (Jay, 2026-09-21: "school-lunch center" is too
-#   literal). Glossary § 5, the school-lunch conversations.
+#   Japanese). Kyushoku sentaa is the central kitchen that cooks for a district's schools, whose
+#   pupils eat in their classrooms, so never "cafeteria"; the line says "a school lunch" (Jay,
+#   2026-12-21), which loses the kitchen and says nothing false. Glossary § 5.

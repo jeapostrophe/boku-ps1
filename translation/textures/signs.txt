@@ -6,9 +6,11 @@
 # Two painted lines, white on dark wood. The board runs off the right edge of the screen and
 # the Japanese is cut there, mid-line; the English is worded to fit the part on screen (Jay,
 # 2026-09-24), at twice the game's glyphs; the build refuses a line that does not fit and
-# says how much room there is. The Japanese, as far as it is painted: while high tides are
+# says how much room there is. The Japanese, as far as it is painted: while storm surges are
 # occurring / swimming during that period is ...
-tex@M_C15.0	High tide
+# NOTE M_C15.0: takashio is a storm surge, not the everyday high tide (mancho). "Storm surge" is
+#   148 px and the board shows 102, so the sign names the weather (Jay, 2026-12-21).
+tex@M_C15.0	Storms
 tex@M_C15.1	No swimming
 
 # --- M_I14000: Saori's farewell note (PLAN GFX-08), the close-up examining her empty camp

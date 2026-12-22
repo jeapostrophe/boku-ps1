@@ -272,8 +272,8 @@ def test_every_diary_page_but_the_dummy_has_an_entry(inv):
 
 @pytest.mark.parametrize("key", sorted(diary_entries()))
 def test_each_diary_page_carries_its_entry_and_no_japanese(inv, patched, key):
-    """Every line the entry wraps to (in the page's width, the game's glyphs) is found once
-    on the rebuilt panel, and the panel's dark type is exactly those lines."""
+    """Every line the entry and its caption wrap to (in the page's width, the game's glyphs) is
+    found once on the rebuilt panel, and the panel's dark type is exactly those lines."""
     from boku import diary
 
     face = GameFace.from_sheet(inv.get(FONT_SHEET_ID).tim)
@@ -284,7 +284,7 @@ def test_each_diary_page_carries_its_entry_and_no_japanese(inv, patched, key):
     box = (panel.left, panel.repaint_top, panel.width, panel.bottom - panel.repaint_top + 1)
     marks = paint.dark_type(after, 0, box, spread=40)
     covered: set = set()
-    for line in wrap(entry.text, face, panel.text_width):
+    for line in (x for part in tt.lines_of(entry) for x in wrap(part, face, panel.text_width)):
         ink = face.ink(line)
         spots = placements(ink, marks)
         assert len(spots) == 1, f"{key}: {line!r} found {len(spots)} times"
@@ -376,9 +376,29 @@ def test_a_word_wider_than_a_line_is_refused_not_clipped(archive, inv, tmp_path)
         diary_check(archive, inv, tmp_path, "nikki@NIKKI_001\t" + "WOW" * 20 + "!\n")
 
 
-def test_a_line_break_in_a_diary_entry_is_refused(archive, inv, tmp_path):
-    with pytest.raises(tt.TextureTextError, match="one paragraph"):
-        diary_check(archive, inv, tmp_path, "nikki@NIKKI_001\tThe bugs are fast. // I lost.\n")
+def test_a_caption_stands_apart_from_the_entry_when_the_page_has_room(inv):
+    """The caption is the lettering inside the drawing, not the day's entry: a blank line keeps
+    them apart, and it is the first thing to go when the page is full."""
+    from boku import diary
+
+    face = GameFace.from_sheet(inv.get(FONT_SHEET_ID).tim)
+    assert diary.page_lines("The bugs are fast. // 'I lost.'", face) == [
+        "The bugs are fast.", "", "'I lost.'"
+    ]  # fmt: skip
+    long = " ".join(["abcde"] * 4 * 4)
+    entry = wrap(long, face, diary.PANEL.text_width)
+    assert len(entry) == len(diary.line_tops()) - 1
+    assert diary.page_lines(f"{long} // 'I lost.'", face) == [*entry, "'I lost.'"]
+
+
+def test_a_caption_that_does_not_fit_is_refused_and_so_is_a_second_one(archive, inv, tmp_path):
+    long = " ".join(["abcde"] * 4 * 4)
+    caption = " ".join(["abcde"] * 4 * 2)
+    with pytest.raises(tt.TextureTextError, match="wraps to 6 lines and the page holds 5"):
+        diary_check(archive, inv, tmp_path, f"nikki@NIKKI_001\t{long} // {caption}\n")
+    for text in ("A bug. // 'One.' // 'Two.'", "A bug. // // 'One.'"):
+        with pytest.raises(tt.TextureTextError, match="one caption"):
+            diary_check(archive, inv, tmp_path, f"nikki@NIKKI_001\t{text}\n")
 
 
 def test_the_shaded_page_047_is_measured_and_accepted(archive, inv, tmp_path):

@@ -141,6 +141,19 @@ def line_tops(panel: Panel = PANEL) -> list[int]:
     return out
 
 
+CAPTION_BREAK = " // "
+"""Between an entry and its caption, the English of what the page's drawing has written in it."""
+
+
+def page_lines(text: str, face: Face, panel: Panel = PANEL) -> list[str]:
+    """The lines `text` is set in: the entry's, then its caption's if it has one, a blank line
+    keeping them apart when the page has room for it."""
+    entry, *caption = (wrap(part, face, panel.text_width) for part in text.split(CAPTION_BREAK))
+    below = [line for part in caption for line in part]
+    apart = below and len(entry) + 1 + len(below) <= len(line_tops(panel))
+    return [*entry, *([""] if apart else []), *below]
+
+
 # --- measurement ------------------------------------------------------------------------------
 
 
@@ -414,7 +427,8 @@ def redraw_page(
     panel: Panel = PANEL,
     colours: PageColours | None = None,
 ) -> Redraw:
-    """Blank the panel, rule it horizontally and typeset `text`, in palette indices only.
+    """Blank the panel, rule it horizontally and typeset `text` (an entry, and its caption
+    after a `CAPTION_BREAK`), in palette indices only.
     `colours` is the page's `page_colours`, when the caller has already read them."""
     tim = texture.tim
     colours = colours or page_colours(texture, panel)
@@ -443,7 +457,7 @@ def redraw_page(
             put(x, rule_y, colours.rule)
 
     # 3. the English.
-    lines = wrap(text, face, panel.text_width)
+    lines = page_lines(text, face, panel)
     drawn, overflow = lines[: len(tops)], lines[len(tops) :]
     for top, line in zip(tops, drawn, strict=False):
         x = panel.left + TEXT_MARGIN

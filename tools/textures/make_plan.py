@@ -162,7 +162,7 @@ RULES: list[tuple[str, int, str, str, str, str]] = [
         r"^_DATA_M_FILES\.BIN_M_C15[01]00\.BIN__",
         2,
         "P",
-        "beach notice board about high tides and swimming",
+        "beach notice board about storm surges and swimming",
         "new (2 lines)",
         "frontal dark-wood board in the corner of both map variants' background atlas; the "
         "white type is painted out along the grain and the English painted in 2x "
