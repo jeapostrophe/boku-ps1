@@ -61,6 +61,7 @@ dump every version patches: your image before patching.
 | original | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` |
 | v1 | `3ab94dcb5338bd17a8cf848d931efc0476fc9aa4` |
 | v2 | `bb8611f5bed59474c40a8a30ff29b1fa213100b3` |
+| v3 | `cd533d0d47e5ac8b084110ed02dcc818f637b77c` |
 
 A version is listed here as it is published.
 
