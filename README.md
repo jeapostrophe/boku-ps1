@@ -149,6 +149,13 @@ shorter. What each one knows is written up in
   [snake7594/boku-natsu-portable-kr-patch](https://github.com/snake7594/boku-natsu-portable-kr-patch) —
   PSP port: a precise dialogue-format spec, and a 2,020-code character table.
 
+[Alexxanddr](https://github.com/Alexxanddr) has released two Italian fan translations.
+
+* [Alexxanddr/boku-ps1-ita](https://github.com/Alexxanddr/boku-ps1-ita) —
+  *Boku no Natsuyasumi* (PS1), based on this project's English translation and tools.
+* [Alexxanddr/boku-2-ita](https://github.com/Alexxanddr/boku-2-ita) —
+  *Boku no Natsuyasumi 2* (PS2), translated directly from Japanese.
+
 ## Contributing
 
 The whole project is in this repository — the tools, the format notes, the translation and
